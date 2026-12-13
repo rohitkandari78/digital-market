@@ -1,6 +1,6 @@
-# Crestline Digital Website
+# HK TECQ Digital Marketing Agency Website
 
-Multi-page digital marketing agency website built with HTML5, CSS3, and vanilla JavaScript (no build tools or frameworks required).
+Multi-page digital marketing agency website for **HK TECQ** ("Build Beyond Ordinary"), built with HTML5, CSS3, and vanilla JavaScript (no build tools or frameworks required).
 
 ## Folder Structure
 
@@ -33,6 +33,7 @@ digital-market/
 │   │   ├── menu.js
 │   │   └── contact-form.js
 │   └── images/
+│       └── hk-tecq-logo.jpg
 ├── vercel.json
 └── README.md
 ```
@@ -52,7 +53,7 @@ Then open `http://localhost:8000`.
 
 Replace the sample agency details across the HTML files with your own:
 
-- Agency name (`Crestline Digital` / monogram `CD`)
-- Location (`Austin, TX`), address (`412 Congress Ave, Suite 300, Austin, TX 78701`), phone (`(512) 555-0148`), email (`hello@crestlinedigital.com`), and hours
+- Agency details (`HK TECQ` / `Build Beyond Ordinary`)
+- Location (`Austin, TX`), address (`412 Congress Ave, Suite 300, Austin, TX 78701`), phone (`8630207586`), email (`rohitkandari148@gmail.com`), and hours
 - Sample case metrics, testimonials, and leadership names in `index.html` and `about.html`
 - Form handler URL (`action="[FORM_ACTION_URL]"`) in `contact.html`

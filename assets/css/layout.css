@@ -53,7 +53,7 @@
 }
 
 .top-bar-contact a:hover {
-  color: #93c5fd;
+  color: #c4b5fd;
 }
 
 .top-bar-sep {
@@ -107,18 +107,14 @@
   color: var(--text-primary);
 }
 
-.brand-badge {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 32px;
-  height: 32px;
-  border-radius: 8px;
-  background-color: var(--accent);
-  color: #ffffff;
-  font-size: 0.875rem;
-  font-weight: 800;
-  letter-spacing: -0.02em;
+.brand-logo {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-pill);
+  object-fit: cover;
+  display: block;
+  flex-shrink: 0;
+  border: 1px solid rgba(109, 40, 217, 0.35);
 }
 
 .menu-toggle {
@@ -362,7 +358,7 @@
 .page-hero {
   background-color: var(--bg-dark);
   background-image:
-    radial-gradient(circle at 82% 18%, rgba(37, 99, 235, 0.22), transparent 52%),
+    radial-gradient(circle at 82% 18%, rgba(124, 58, 237, 0.24), transparent 52%),
     linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
   background-size: auto, 48px 48px, 48px 48px;
@@ -520,10 +516,40 @@
   min-width: 0;
 }
 
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.footer-logo {
+  width: 58px;
+  height: 58px;
+  border-radius: var(--radius-pill);
+  object-fit: cover;
+  display: block;
+  flex-shrink: 0;
+  border: 1px solid rgba(196, 181, 253, 0.3);
+}
+
+.footer-tagline {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #c4b5fd;
+}
+
 .footer-heading {
   font-size: 0.9375rem;
   color: #ffffff;
   margin-bottom: 16px;
+}
+
+.footer-brand .footer-heading {
+  margin-bottom: 2px;
 }
 
 .footer-text {
