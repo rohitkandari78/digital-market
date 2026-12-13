@@ -15,20 +15,14 @@
 }
 
 .pill-badge-dark {
-  background-color: rgba(124, 58, 237, 0.2);
-  border-color: rgba(196, 181, 253, 0.32);
-  color: #c4b5fd;
+  background-color: rgba(37, 99, 235, 0.22);
+  border-color: rgba(147, 197, 253, 0.34);
+  color: #93c5fd;
 }
 
 .section-header {
   max-width: 680px;
   margin-bottom: 40px;
-}
-
-.section-header-center {
-  text-align: center;
-  margin-left: auto;
-  margin-right: auto;
 }
 
 .section-lead {
@@ -165,169 +159,61 @@
   }
 }
 
-/* Hero Analytics Dashboard Card */
+/* Hero Quick Consultation Form Card */
 
-.dashboard-card {
+.hero-consult-card {
   background-color: var(--bg-page);
   color: var(--text-primary);
   border: 1px solid rgba(255, 255, 255, 0.16);
   border-radius: var(--radius-lg);
-  padding: 20px;
+  padding: 24px;
   box-shadow: var(--shadow-dark);
 }
 
-.dash-header {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 8px;
-  padding-bottom: 14px;
-  border-bottom: 1px solid var(--border);
-  margin-bottom: 16px;
-}
-
-.dash-title {
-  font-family: var(--font-display);
-  font-size: 0.9375rem;
-  font-weight: 700;
-  color: var(--text-primary);
-}
-
-.dash-badge {
-  display: inline-block;
-  padding: 3px 10px;
-  border-radius: var(--radius-pill);
-  background-color: var(--positive-soft);
-  color: var(--positive);
-  font-size: 0.75rem;
-  font-weight: 700;
-}
-
-.dash-kpis {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 10px;
-  margin-bottom: 16px;
-}
-
-.dash-kpi {
-  background-color: var(--bg-subtle);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-sm);
-  padding: 10px 12px;
-}
-
-.dash-kpi-label {
-  display: block;
-  font-size: 0.75rem;
-  color: var(--text-muted);
-}
-
-.dash-kpi-value {
-  display: block;
+.hero-consult-title {
   font-family: var(--font-display);
   font-size: 1.25rem;
-  font-weight: 800;
-  color: var(--text-primary);
-  margin: 2px 0;
-}
-
-.dash-kpi-trend {
-  display: block;
-  font-size: 0.75rem;
-  font-weight: 600;
-  color: var(--positive);
-}
-
-.dash-chart-box {
-  background-color: var(--bg-subtle);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-sm);
-  padding: 12px 12px 6px;
-  margin-bottom: 16px;
-}
-
-.dash-chart {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
-.dash-channels {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 10px;
-}
-
-.dash-channel-row {
-  font-size: 0.8125rem;
-}
-
-.dash-channel-head {
-  display: flex;
-  justify-content: space-between;
-  font-weight: 600;
-  color: var(--text-secondary);
-  margin-bottom: 4px;
-}
-
-.dash-bar-track {
-  height: 7px;
-  background-color: var(--bg-muted);
-  border-radius: var(--radius-pill);
-  overflow: hidden;
-}
-
-.dash-bar-fill {
-  height: 100%;
-  background-color: var(--accent);
-  border-radius: var(--radius-pill);
-}
-
-.dash-bar-78 {
-  width: 78%;
-}
-
-.dash-bar-64 {
-  width: 64%;
-}
-
-.dash-bar-52 {
-  width: 52%;
-}
-
-.dash-caption {
-  margin-top: 12px;
-  font-size: 0.75rem;
-  color: var(--text-muted);
-}
-
-/* Core pillars strip */
-
-.pillar-strip {
-  background-color: var(--bg-subtle);
-  border-bottom: 1px solid var(--border);
-  padding: 28px 0;
-}
-
-.pillar-item {
-  border-left: 2px solid var(--accent);
-  padding-left: 14px;
-}
-
-.pillar-title {
-  display: block;
-  font-family: var(--font-display);
   font-weight: 700;
-  font-size: 0.9375rem;
   color: var(--text-primary);
-  margin-bottom: 2px;
+  margin-bottom: 6px;
 }
 
-.pillar-desc {
+.hero-consult-sub {
   font-size: 0.875rem;
   color: var(--text-secondary);
+  margin-bottom: 18px;
+}
+
+.hero-consult-card .form-group {
+  margin-bottom: 14px;
+}
+
+/* SEO & Agency Benefits List */
+
+.benefit-list {
+  list-style: none;
+  padding: 0;
+  margin: 24px 0 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+}
+
+@media (min-width: 680px) {
+  .benefit-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.benefit-list li {
+  background-color: var(--bg-page);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--text-primary);
 }
 
 /* Interactive category filter pills */
@@ -467,56 +353,6 @@
   color: var(--accent);
 }
 
-/* Case study cards */
-
-.case-card {
-  background-color: var(--bg-page);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-  padding: 28px;
-  box-shadow: var(--shadow-sm);
-  display: flex;
-  flex-direction: column;
-}
-
-.case-industry {
-  font-size: 0.75rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--accent);
-  margin-bottom: 8px;
-}
-
-.case-metrics {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
-  padding: 14px 0;
-  margin: 14px 0;
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
-}
-
-.case-metric-num {
-  display: block;
-  font-family: var(--font-display);
-  font-size: 1.5rem;
-  font-weight: 800;
-  color: var(--text-primary);
-  line-height: 1.15;
-}
-
-.case-metric-label {
-  font-size: 0.8125rem;
-  color: var(--text-muted);
-}
-
-.case-summary {
-  font-size: 0.9375rem;
-  color: var(--text-secondary);
-}
-
 /* Process cards */
 
 .process-card {
@@ -544,61 +380,6 @@
 .process-card p {
   font-size: 0.9375rem;
   color: var(--text-secondary);
-}
-
-/* Testimonials */
-
-.testimonial-card {
-  background-color: var(--bg-page);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-  padding: 26px;
-  box-shadow: var(--shadow-sm);
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-
-.testimonial-quote {
-  font-size: 0.9375rem;
-  color: var(--text-primary);
-  margin-bottom: 20px;
-}
-
-.testimonial-author {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding-top: 16px;
-  border-top: 1px solid var(--border);
-}
-
-.avatar-badge {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 40px;
-  height: 40px;
-  border-radius: var(--radius-pill);
-  background-color: var(--accent-soft);
-  color: var(--accent);
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 0.875rem;
-  flex-shrink: 0;
-}
-
-.author-name {
-  display: block;
-  font-weight: 700;
-  font-size: 0.9375rem;
-  color: var(--text-primary);
-}
-
-.author-role {
-  display: block;
-  font-size: 0.8125rem;
-  color: var(--text-muted);
 }
 
 /* Interactive FAQ accordion */
@@ -663,7 +444,7 @@
 
 .cta-banner {
   background-color: var(--bg-dark);
-  background-image: radial-gradient(circle at 85% 30%, rgba(124, 58, 237, 0.28), transparent 55%);
+  background-image: radial-gradient(circle at 85% 30%, rgba(37, 99, 235, 0.28), transparent 55%);
   color: var(--text-inverse);
   border-radius: var(--radius-lg);
   padding: 36px 28px;
@@ -804,10 +585,10 @@
 }
 
 .sidebar-card-dark .sidebar-contact a {
-  color: #c4b5fd;
+  color: #93c5fd;
 }
 
-/* About hero emblem */
+/* About hero emblem & mission cards */
 
 .about-emblem-card {
   display: flex;
@@ -829,7 +610,7 @@
   object-fit: cover;
   display: block;
   margin-bottom: 14px;
-  border: 1px solid rgba(196, 181, 253, 0.3);
+  border: 1px solid rgba(147, 197, 253, 0.32);
 }
 
 .about-emblem-caption {
@@ -837,7 +618,19 @@
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #c4b5fd;
+  color: #93c5fd;
+}
+
+.mission-card {
+  background-color: var(--bg-page);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 28px;
+  box-shadow: var(--shadow-sm);
+}
+
+.mission-card p {
+  color: var(--text-secondary);
 }
 
 .sidebar-list a {
@@ -847,54 +640,6 @@
 
 .sidebar-list a:hover {
   color: var(--accent);
-}
-
-/* About page team & partner pills */
-
-.team-card {
-  background-color: var(--bg-page);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-  padding: 24px;
-}
-
-.avatar-lg {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 52px;
-  height: 52px;
-  border-radius: var(--radius-md);
-  background-color: var(--accent);
-  color: #ffffff;
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 1.125rem;
-  margin-bottom: 14px;
-}
-
-.team-role {
-  font-size: 0.875rem;
-  font-weight: 600;
-  color: var(--accent);
-  margin-bottom: 8px;
-}
-
-.partner-pills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 16px;
-}
-
-.partner-pill {
-  padding: 8px 14px;
-  border: 1px solid var(--border);
-  border-radius: var(--radius-pill);
-  background-color: var(--bg-page);
-  font-size: 0.875rem;
-  font-weight: 600;
-  color: var(--text-secondary);
 }
 
 /* Data tables */
@@ -1091,11 +836,19 @@
 /* Contact form & office details */
 
 .contact-card {
+  scroll-margin-top: 96px;
   background-color: var(--bg-page);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
   padding: 28px;
   box-shadow: var(--shadow-md);
+}
+
+.connect-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
 }
 
 @media (min-width: 768px) {

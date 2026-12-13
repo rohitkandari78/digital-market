@@ -1,7 +1,9 @@
 (function () {
-  /* Mobile menu toggle */
+  /* Mobile menu toggle & Services accordion */
   var toggleButton = document.querySelector(".menu-toggle");
   var nav = document.getElementById("site-nav");
+  var dropdownItems = document.querySelectorAll(".nav-dropdown");
+  var i;
 
   if (toggleButton && nav) {
     nav.classList.add("is-collapsed");
@@ -9,12 +11,41 @@
     toggleButton.addEventListener("click", function () {
       var isOpen = nav.classList.toggle("is-open");
       toggleButton.setAttribute("aria-expanded", isOpen ? "true" : "false");
+
+      if (!isOpen) {
+        for (i = 0; i < dropdownItems.length; i += 1) {
+          dropdownItems[i].classList.remove("is-open");
+          var innerToggle = dropdownItems[i].querySelector(".nav-dropdown-toggle");
+          if (innerToggle) {
+            innerToggle.setAttribute("aria-expanded", "false");
+          }
+        }
+      }
     });
+  }
+
+  for (i = 0; i < dropdownItems.length; i += 1) {
+    (function (dropdown) {
+      var trigger = dropdown.querySelector(".nav-dropdown-toggle");
+      if (!trigger) {
+        return;
+      }
+
+      trigger.addEventListener("click", function (event) {
+        var isMobileMode = toggleButton && window.getComputedStyle(toggleButton).display !== "none";
+        if (!isMobileMode) {
+          return;
+        }
+
+        event.preventDefault();
+        var isSubOpen = dropdown.classList.toggle("is-open");
+        trigger.setAttribute("aria-expanded", isSubOpen ? "true" : "false");
+      });
+    })(dropdownItems[i]);
   }
 
   /* Interactive FAQ accordion */
   var faqTriggers = document.querySelectorAll(".faq-trigger");
-  var i;
 
   for (i = 0; i < faqTriggers.length; i += 1) {
     faqTriggers[i].addEventListener("click", function () {

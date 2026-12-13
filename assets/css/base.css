@@ -4,8 +4,8 @@
   --bg-page: #ffffff;
   --bg-subtle: #f8fafc;
   --bg-muted: #f1f5f9;
-  --bg-dark: #090b14;
-  --bg-dark-elevated: #121628;
+  --bg-dark: #0b1324;
+  --bg-dark-elevated: #131f38;
 
   --text-primary: #0f172a;
   --text-secondary: #475569;
@@ -13,10 +13,10 @@
   --text-inverse: #f8fafc;
   --text-inverse-muted: #cbd5e1;
 
-  --accent: #6d28d9;
-  --accent-hover: #5b21b6;
-  --accent-soft: #f5f3ff;
-  --accent-border: #ddd6fe;
+  --accent: #1d4ed8;
+  --accent-hover: #1e40af;
+  --accent-soft: #eff6ff;
+  --accent-border: #bfdbfe;
   --positive: #059669;
   --positive-soft: #ecfdf5;
 
