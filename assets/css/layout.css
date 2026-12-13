@@ -333,8 +333,9 @@
     display: none;
     position: absolute;
     top: 100%;
-    left: -140px;
-    width: 680px;
+    left: -180px;
+    width: min(780px, calc(100vw - 40px));
+    white-space: normal;
     margin: 0;
     padding: 20px;
     background-color: var(--bg-page);
@@ -350,7 +351,7 @@
   }
 
   .dropdown-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 20px;
   }
 
@@ -360,6 +361,7 @@
     color: var(--text-primary);
     font-size: 0.875rem;
     font-weight: 500;
+    line-height: 1.35;
   }
 
   .dropdown-col-list a:hover,
@@ -413,6 +415,22 @@
   grid-template-columns: minmax(0, 1fr);
   gap: 36px;
   align-items: center;
+}
+
+.hero-center {
+  text-align: center;
+  max-width: 780px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-center .hero-lead {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-center .btn-row {
+  justify-content: center;
 }
 
 @media (min-width: 960px) {
