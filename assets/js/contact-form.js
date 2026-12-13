@@ -48,7 +48,7 @@
     var phoneDigits = phoneInput.value.replace(/\D/g, "");
 
     if (nameInput.value.trim().length < 2) {
-      showError(nameInput, "Please enter your name.");
+      showError(nameInput, "Please enter your full name.");
       firstInvalid = firstInvalid || nameInput;
     }
 
@@ -63,12 +63,12 @@
     }
 
     if (serviceSelect.value === "") {
-      showError(serviceSelect, "Please choose a service from the list.");
+      showError(serviceSelect, "Please select the service you need help with.");
       firstInvalid = firstInvalid || serviceSelect;
     }
 
     if (messageInput.value.trim().length < 10) {
-      showError(messageInput, "Please enter a short message (at least 10 characters).");
+      showError(messageInput, "Please describe your project or question (at least 10 characters).");
       firstInvalid = firstInvalid || messageInput;
     }
 
@@ -82,7 +82,7 @@
     if (firstInvalid) {
       event.preventDefault();
       if (statusBox) {
-        statusBox.textContent = "Please check the highlighted fields below and try again.";
+        statusBox.textContent = "Please review the highlighted fields below and try again.";
         statusBox.className = "form-status form-status-error";
       }
       firstInvalid.focus();
@@ -90,12 +90,13 @@
     }
 
     var actionUrl = (form.getAttribute("action") || "").trim();
-    if (actionUrl === "" || actionUrl === "[FORM_ACTION_URL]") {
+    if (actionUrl === "" || actionUrl === "#" || actionUrl === "[FORM_ACTION_URL]") {
       event.preventDefault();
       if (statusBox) {
-        statusBox.textContent = "Form fields look valid. Replace [FORM_ACTION_URL] in contact.html with your form handler URL to accept live submissions.";
+        statusBox.textContent = "Thank you. Your inquiry passed validation. Connect a form endpoint in contact.html to receive live email submissions.";
         statusBox.className = "form-status form-status-success";
       }
+      form.reset();
     }
   });
 })();

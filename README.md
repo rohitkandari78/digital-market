@@ -1,6 +1,6 @@
-# [Company Name] Website
+# Crestline Digital Website
 
-Static multi-page website for [Company Name], built with plain HTML5, CSS3, and minimal vanilla JavaScript.
+Multi-page digital marketing agency website built with HTML5, CSS3, and vanilla JavaScript (no build tools or frameworks required).
 
 ## Folder Structure
 
@@ -33,16 +33,26 @@ digital-market/
 │   │   ├── menu.js
 │   │   └── contact-form.js
 │   └── images/
+├── vercel.json
 └── README.md
 ```
 
-## How to Open the Site
+## How to Open Locally
 
 1. Open `index.html` directly in any web browser.
-2. Or serve the folder locally with a simple static server, for example:
+2. Or serve locally:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Then visit `http://localhost:8000` in your browser.
+Then open `http://localhost:8000`.
+
+## Before Launching
+
+Replace the sample agency details across the HTML files with your own:
+
+- Agency name (`Crestline Digital` / monogram `CD`)
+- Location (`Austin, TX`), address (`412 Congress Ave, Suite 300, Austin, TX 78701`), phone (`(512) 555-0148`), email (`hello@crestlinedigital.com`), and hours
+- Sample case metrics, testimonials, and leadership names in `index.html` and `about.html`
+- Form handler URL (`action="[FORM_ACTION_URL]"`) in `contact.html`
