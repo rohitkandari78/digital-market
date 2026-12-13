@@ -1,4 +1,51 @@
 (function () {
+  function normalizeRoute(pathStr) {
+    var clean = pathStr.split("?")[0].split("#")[0].replace(/\/+$/, "");
+    var parts = clean.split("/");
+    var last = (parts[parts.length - 1] || "").replace(/\.html$/i, "");
+    var parent = parts.length > 1 ? parts[parts.length - 2] : "";
+
+    if (parent === "services") {
+      return "services/" + (last || "index");
+    }
+    if (last === "services") {
+      return "services/index";
+    }
+    if (!last || last === "index") {
+      return "index";
+    }
+    return last;
+  }
+
+  /* Highlight active navigation item and open service link */
+  var currentRoute = normalizeRoute(window.location.pathname);
+  var urlHelper = document.createElement("a");
+  var navLinks = document.querySelectorAll(".nav-link");
+  var subLinks = document.querySelectorAll(".dropdown-col-list a");
+  var n;
+
+  for (n = 0; n < navLinks.length; n += 1) {
+    urlHelper.href = navLinks[n].getAttribute("href") || "";
+    var navRoute = normalizeRoute(urlHelper.pathname);
+    var isExactNav = navRoute === currentRoute;
+    var isServiceSection = navRoute === "services/index" && currentRoute.indexOf("services/") === 0;
+
+    if (isExactNav || isServiceSection) {
+      navLinks[n].classList.add("is-active");
+      if (isExactNav) {
+        navLinks[n].setAttribute("aria-current", "page");
+      }
+    }
+  }
+
+  for (n = 0; n < subLinks.length; n += 1) {
+    urlHelper.href = subLinks[n].getAttribute("href") || "";
+    if (normalizeRoute(urlHelper.pathname) === currentRoute) {
+      subLinks[n].classList.add("is-active");
+      subLinks[n].setAttribute("aria-current", "page");
+    }
+  }
+
   /* Mobile menu toggle & Services accordion */
   var toggleButton = document.querySelector(".menu-toggle");
   var nav = document.getElementById("site-nav");
