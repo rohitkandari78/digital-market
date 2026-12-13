@@ -56,6 +56,6 @@ Then open `http://localhost:8000`.
 Replace the sample agency details across the HTML files with your own:
 
 - Agency details (`HK TECQ` / `Build Beyond Ordinary`)
-- Location (`Austin, TX`), address (`412 Congress Ave, Suite 300, Austin, TX 78701`), phone (`8630207586`), email (`rohitkandari148@gmail.com`), and hours
+- Location (`Austin, TX`), address (`412 Congress Ave, Suite 300, Austin, TX 78701`), phone (`8630206886`), email (`yourmail.com`), and hours
 - Sample case metrics, testimonials, and leadership names in `index.html` and `about.html`
 - Form handler URL (`action="[FORM_ACTION_URL]"`) in `contact.html`

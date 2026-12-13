@@ -101,8 +101,8 @@
 
       var bodyText = summaryLines.join("\n");
       var subject = "Consultation Request - " + serviceText;
-      var emailUrl = "mailto:rohitkandari148@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(bodyText);
-      var waUrl = "https://wa.me/918630207586?text=" + encodeURIComponent(bodyText);
+      var emailUrl = "mailto:yourmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(bodyText);
+      var waUrl = "https://wa.me/918630206886?text=" + encodeURIComponent(bodyText);
 
       var actionsWrap = document.createElement("div");
       actionsWrap.className = "connect-actions";
@@ -143,7 +143,7 @@
         event.preventDefault();
         if (statusBox) {
           var actions = buildConnectLinks();
-          statusBox.textContent = "Your inquiry details are ready. Connect instantly via WhatsApp, Email, or call 8630207586:";
+          statusBox.textContent = "Your inquiry details are ready. Connect instantly via WhatsApp, Email, or call 8630206886:";
           statusBox.className = "form-status form-status-success";
           statusBox.appendChild(actions);
         }
