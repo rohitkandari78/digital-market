@@ -2,13 +2,15 @@
 
 :root {
   --color-bg: #ffffff;
-  --color-surface: #f6f7f9;
-  --color-text: #1f2328;
-  --color-text-muted: #525860;
-  --color-accent: #1a4b7c;
-  --color-accent-hover: #12365a;
-  --color-border: #d0d7de;
-  --color-border-strong: #9aa4b0;
+  --color-surface: #f4f6f9;
+  --color-surface-strong: #eaeff5;
+  --color-text: #151b23;
+  --color-text-muted: #4b5563;
+  --color-accent: #13406e;
+  --color-accent-hover: #0b2948;
+  --color-accent-tint: #eef3f8;
+  --color-border: #d4dce4;
+  --color-border-strong: #9aa8b8;
   --color-error: #9e1c23;
   --color-error-bg: #fdf2f2;
   --color-success: #1b5e3a;
@@ -50,13 +52,24 @@ h1,
 h2,
 h3 {
   margin: 0 0 var(--space-2);
-  color: var(--color-accent);
   font-weight: 700;
+}
+
+h1,
+h2 {
+  color: var(--color-accent);
+  letter-spacing: -0.015em;
+}
+
+h3 {
+  color: var(--color-text);
+  font-size: 1.125rem;
+  line-height: 1.35;
 }
 
 h1 {
   font-size: 2rem;
-  line-height: 1.2;
+  line-height: 1.18;
 }
 
 h2 {
@@ -64,14 +77,13 @@ h2 {
   line-height: 1.25;
 }
 
-h3 {
-  font-size: 1.125rem;
-  line-height: 1.35;
-}
-
 @media (min-width: 720px) {
   h1 {
-    font-size: 2.25rem;
+    font-size: 2.375rem;
+  }
+
+  h2 {
+    font-size: 1.625rem;
   }
 }
 
@@ -92,6 +104,7 @@ figure:last-child {
 a {
   color: var(--color-accent);
   text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 a:hover {

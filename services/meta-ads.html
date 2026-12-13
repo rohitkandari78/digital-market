@@ -12,10 +12,27 @@
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <p class="top-bar-info">Digital Marketing &amp; Web Agency &middot; [City] &middot; [Working Hours]</p>
+      <div class="top-bar-contact">
+        <a href="mailto:[Email]">[Email]</a>
+        <span class="top-bar-sep" aria-hidden="true">/</span>
+        <a href="tel:[Phone]">[Phone]</a>
+      </div>
+    </div>
+  </div>
+
   <header class="site-header">
     <div class="container header-inner">
       <div class="header-top">
-        <a class="brand-name" href="../index.html">[Company Name]</a>
+        <a class="brand-link" href="../index.html">
+          <svg class="brand-mark" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="2" y="3" width="8" height="18" rx="2" fill="currentColor"></rect>
+            <rect x="13" y="8" width="9" height="13" rx="2" fill="currentColor" opacity="0.55"></rect>
+          </svg>
+          <span class="brand-name">[Company Name]</span>
+        </a>
         <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
       </div>
       <nav id="site-nav" class="site-nav" aria-label="Main navigation">
@@ -24,21 +41,25 @@
           <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
           <li class="nav-item nav-dropdown">
             <a class="nav-link nav-dropdown-toggle" href="../services/index.html" aria-haspopup="true">Services</a>
-            <ul class="dropdown-menu" aria-label="Services submenu">
-              <li><a href="../services/index.html">All Services</a></li>
-              <li><a href="../services/seo.html">Search Engine Optimization (SEO)</a></li>
-              <li><a href="../services/local-seo-google-my-business.html">Local SEO &amp; Google My Business</a></li>
-              <li><a href="../services/link-building.html">Link Building</a></li>
-              <li><a href="../services/content-marketing.html">Content Marketing</a></li>
-              <li><a href="../services/social-media-marketing.html">Social Media Marketing</a></li>
-              <li><a href="../services/meta-ads.html">Meta Ads (Facebook &amp; Instagram)</a></li>
-              <li><a href="../services/google-ads.html">Google Ads</a></li>
-              <li><a href="../services/influencer-marketing.html">Influencer Marketing</a></li>
-              <li><a href="../services/website-design.html">Website Design</a></li>
-              <li><a href="../services/web-development.html">Web Development</a></li>
-              <li><a href="../services/app-development.html">App Development (Android &amp; iOS)</a></li>
-              <li><a href="../services/cyber-security.html">Cyber Security</a></li>
-            </ul>
+            <div class="dropdown-menu" aria-label="Services submenu">
+              <div class="dropdown-header">
+                <a class="dropdown-all-link" href="../services/index.html">All Services Overview &rarr;</a>
+              </div>
+              <ul class="dropdown-list">
+                <li><a href="../services/seo.html">Search Engine Optimization (SEO)</a></li>
+                <li><a href="../services/local-seo-google-my-business.html">Local SEO &amp; Google My Business</a></li>
+                <li><a href="../services/link-building.html">Link Building</a></li>
+                <li><a href="../services/content-marketing.html">Content Marketing</a></li>
+                <li><a href="../services/social-media-marketing.html">Social Media Marketing</a></li>
+                <li><a href="../services/meta-ads.html">Meta Ads (Facebook &amp; Instagram)</a></li>
+                <li><a href="../services/google-ads.html">Google Ads</a></li>
+                <li><a href="../services/influencer-marketing.html">Influencer Marketing</a></li>
+                <li><a href="../services/website-design.html">Website Design</a></li>
+                <li><a href="../services/web-development.html">Web Development</a></li>
+                <li><a href="../services/app-development.html">App Development (Android &amp; iOS)</a></li>
+                <li><a href="../services/cyber-security.html">Cyber Security</a></li>
+              </ul>
+            </div>
           </li>
           <li class="nav-item"><a class="nav-link" href="../blog.html">Blog</a></li>
           <li class="nav-item"><a class="nav-link" href="../contact.html">Contact</a></li>
@@ -52,103 +73,166 @@
   </header>
 
   <main id="main-content">
-    <section class="page-intro">
-      <div class="container content-narrow">
+    <section class="page-intro page-intro-surface">
+      <div class="container">
         <nav class="breadcrumb" aria-label="Breadcrumb">
           <a href="../index.html">Home</a> / <a href="../services/index.html">Services</a> / <span>Meta Ads (Facebook &amp; Instagram)</span>
         </nav>
+        <span class="eyebrow">Paid Social</span>
         <h1>Meta Ads (Facebook &amp; Instagram)</h1>
         <p class="lead">Structured Facebook and Instagram ad campaigns built to generate qualified leads and product sales with reliable event tracking.</p>
         <p>[Company Name] manages Meta Business Manager accounts cleanly so you retain full ownership of your ad account, customer lists, and creative data.</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container content-narrow">
-        <h2>What is included</h2>
-        <p>Our Meta Ads management covers technical tracking, campaign structure, creative testing, and reporting:</p>
-        <ul class="plain-list">
-          <li><strong>Facebook and Instagram campaigns:</strong> Feed, Stories, Reels, and placement setup aligned with lead, traffic, or purchase objectives</li>
-          <li><strong>Audience targeting:</strong> Location-based targeting in [City] and broader markets, interest groups, lookalike audiences, and customer list matching</li>
-          <li><strong>Ad creatives:</strong> Ad copywriting, headline testing, and layout guidance for static images, carousels, and short vertical videos</li>
-          <li><strong>Lead-generation forms:</strong> Native Meta Instant Forms with qualifying questions and CRM or email notification setup, plus landing-page lead tracking</li>
-          <li><strong>Retargeting:</strong> Dedicated campaigns for recent website visitors, product viewers, video viewers, and social page engagers</li>
-          <li><strong>Meta Pixel and Conversions API setup:</strong> Browser Pixel installation paired with server-side Conversions API, domain verification, and event deduplication</li>
-          <li><strong>Monthly reporting:</strong> Clear summaries covering ad spend, cost per lead or purchase, conversion volume, creative performance, and upcoming tests</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section section-alt">
-      <div class="container content-narrow">
-        <h2>Our process</h2>
-        <ol class="step-list">
-          <li>
-            <strong>Account and tracking setup</strong>
-            We review your Meta Business Manager, verify your domain, and configure Meta Pixel and Conversions API so form submissions, phone clicks, or checkouts record accurately.
-          </li>
-          <li>
-            <strong>Audience and creative planning</strong>
-            We structure separate prospecting and retargeting ad sets, define geographic and demographic limits, and prepare multiple copy and creative variations.
-          </li>
-          <li>
-            <strong>Campaign launch and lead-form testing</strong>
-            We launch Facebook and Instagram campaigns, verify that lead-generation forms route smoothly to your sales inbox or CRM, and monitor early delivery.
-          </li>
-          <li>
-            <strong>Ongoing optimization and monthly reporting</strong>
-            Each week we pause underperforming ads, refresh creative angles before fatigue sets in, and send a plain monthly report tied to actual business inquiries.
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container content-narrow">
-        <h2>Who this is for</h2>
-        <p>Meta Ads fit businesses whose services or products appeal visually or benefit from reaching local homeowners, shoppers, or decision-makers before they start searching.</p>
-        <ul class="plain-list">
-          <li>Local clinics, gyms, salons, home services, and event venues targeting residents in [City]</li>
-          <li>E-commerce brands launching products or running catalog retargeting on Facebook and Instagram</li>
-          <li>B2B and service companies capturing direct inquiries through Meta lead-generation forms</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section section-alt">
-      <div class="container content-narrow">
-        <h2>Frequently asked questions</h2>
-        <div class="faq-list">
-          <article class="faq-item">
-            <h3>Why do we need both Meta Pixel and Conversions API?</h3>
-            <p>Browser ad blockers and mobile privacy updates limit what browser-only pixels can track. Adding server-side Conversions API helps Meta record lead and purchase events accurately so campaigns optimize on complete data.</p>
-          </article>
-          <article class="faq-item">
-            <h3>Should we use Meta lead-generation forms or send people to our website?</h3>
-            <p>Both can work well. Instant lead-generation forms reduce friction on mobile and let us add qualifying questions, while website landing pages give buyers more detail. We test both when appropriate and compare lead quality.</p>
-          </article>
-          <article class="faq-item">
-            <h3>Who pays Meta directly for ad spend?</h3>
-            <p>Your business adds its own payment method inside your Meta Business Manager ad account. Our management fee is billed separately, so you always see the exact amount spent on ads.</p>
-          </article>
-          <article class="faq-item">
-            <h3>How often do ad creatives need to be updated?</h3>
-            <p>In smaller local markets like [City], audiences see ads more frequently, so refreshing images, copy, or offers every four to eight weeks helps prevent ad fatigue.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="cta-box">
-          <h2>Want to launch or fix your Facebook and Instagram ads?</h2>
-          <p>Contact [Company Name] for a review of your Meta Business Manager, Pixel, and past campaign data. Call <a href="tel:[Phone]">[Phone]</a> or reach out online.</p>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="../contact.html">Contact Us</a>
-            <a class="btn btn-secondary" href="../services/index.html">All Services</a>
+        <div class="meta-strip">
+          <div class="meta-item">
+            <span class="meta-label">Platforms</span>
+            <span class="meta-value">Facebook &amp; Instagram</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Tracking</span>
+            <span class="meta-value">Meta Pixel + Conversions API</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Billing</span>
+            <span class="meta-value">Direct Client Ad Spend</span>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container service-layout">
+        <div class="service-main">
+          <div class="service-block">
+            <h2>What is included</h2>
+            <p>Our Meta Ads management covers technical tracking, campaign structure, creative testing, and reporting:</p>
+            <ul class="check-list">
+              <li><strong>Facebook and Instagram campaigns:</strong> Feed, Stories, Reels, and placement setup aligned with lead, traffic, or purchase objectives</li>
+              <li><strong>Audience targeting:</strong> Location-based targeting in [City] and broader markets, interest groups, lookalike audiences, and customer list matching</li>
+              <li><strong>Ad creatives:</strong> Ad copywriting, headline testing, and layout guidance for static images, carousels, and short vertical videos</li>
+              <li><strong>Lead-generation forms:</strong> Native Meta Instant Forms with qualifying questions and CRM or email notification setup, plus landing-page lead tracking</li>
+              <li><strong>Retargeting:</strong> Dedicated campaigns for recent website visitors, product viewers, video viewers, and social page engagers</li>
+              <li><strong>Meta Pixel and Conversions API setup:</strong> Browser Pixel installation paired with server-side Conversions API, domain verification, and event deduplication</li>
+              <li><strong>Monthly reporting:</strong> Clear summaries covering ad spend, cost per lead or purchase, conversion volume, creative performance, and upcoming tests</li>
+            </ul>
+
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Campaign component</th>
+                    <th scope="col">What we set up</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Tracking &amp; Attribution</strong></td>
+                    <td>Meta Pixel, Conversions API, domain verification, and standard lead/purchase events</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Lead Capture</strong></td>
+                    <td>On-platform Instant lead-generation forms and dedicated website landing-page forms</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Audience Layers</strong></td>
+                    <td>Local radius targeting around [City], lookalike pools, and warm retargeting audiences</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Monthly Reporting</strong></td>
+                    <td>Ad spend, qualified leads or orders, cost per conversion, and creative test notes</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="service-block">
+            <h2>Our process</h2>
+            <ol class="step-list">
+              <li>
+                <strong>Account and tracking setup</strong>
+                We review your Meta Business Manager, verify your domain, and configure Meta Pixel and Conversions API so form submissions, phone clicks, or checkouts record accurately.
+              </li>
+              <li>
+                <strong>Audience and creative planning</strong>
+                We structure separate prospecting and retargeting ad sets, define geographic and demographic limits, and prepare multiple copy and creative variations.
+              </li>
+              <li>
+                <strong>Campaign launch and lead-form testing</strong>
+                We launch Facebook and Instagram campaigns, verify that lead-generation forms route reliably to your sales inbox or CRM, and monitor early delivery.
+              </li>
+              <li>
+                <strong>Ongoing optimization and monthly reporting</strong>
+                Each week we pause underperforming ads, refresh creative angles before fatigue sets in, and send a plain monthly report tied to actual business inquiries.
+              </li>
+            </ol>
+          </div>
+
+          <div class="service-block">
+            <h2>Who this is for</h2>
+            <p>Meta Ads fit businesses whose services or products appeal visually or benefit from reaching local homeowners, shoppers, or decision-makers before they start searching.</p>
+            <ul class="plain-list">
+              <li>Local clinics, gyms, salons, home services, and event venues targeting residents in [City]</li>
+              <li>E-commerce brands launching products or running catalog retargeting on Facebook and Instagram</li>
+              <li>B2B and service companies capturing direct inquiries through Meta lead-generation forms</li>
+            </ul>
+          </div>
+
+          <div class="service-block">
+            <h2>Frequently asked questions</h2>
+            <div class="faq-list">
+              <article class="faq-item">
+                <h3>Why do we need both Meta Pixel and Conversions API?</h3>
+                <p>Browser ad blockers and mobile privacy updates limit what browser-only pixels can track. Adding server-side Conversions API helps Meta record lead and purchase events accurately so campaigns optimize on complete data.</p>
+              </article>
+              <article class="faq-item">
+                <h3>Should we use Meta lead-generation forms or send people to our website?</h3>
+                <p>Both can work well. Instant lead-generation forms reduce friction on mobile and let us add qualifying questions, while website landing pages give buyers more detail. We test both when appropriate and compare lead quality.</p>
+              </article>
+              <article class="faq-item">
+                <h3>Who pays Meta directly for ad spend?</h3>
+                <p>Your business adds its own payment method inside your Meta Business Manager ad account. Our management fee is billed separately, so you always see the exact amount spent on ads.</p>
+              </article>
+              <article class="faq-item">
+                <h3>How often do ad creatives need to be updated?</h3>
+                <p>In smaller local markets like [City], audiences see ads more frequently, so refreshing images, copy, or offers every four to eight weeks helps prevent ad fatigue.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="cta-box cta-grid">
+            <div>
+              <h2>Want to launch or fix your Facebook and Instagram ads?</h2>
+              <p>Contact [Company Name] for a review of your Meta Business Manager, Pixel, and past campaign data.</p>
+            </div>
+            <div class="cta-actions">
+              <a class="btn btn-primary" href="../contact.html">Contact Us</a>
+              <span class="cta-direct">Call <a href="tel:[Phone]">[Phone]</a> &middot; [Working Hours]</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="service-sidebar" aria-label="Service summary and related links">
+          <div class="sidebar-box sidebar-box-tinted">
+            <h2 class="sidebar-heading">Audit your Meta ad account</h2>
+            <p>We check Pixel and Conversions API events, audience overlap, and creative fatigue before spending more budget.</p>
+            <a class="btn btn-primary btn-block" href="../contact.html">Request Meta Ads Audit</a>
+            <ul class="sidebar-contact">
+              <li><strong>Phone:</strong> <a href="tel:[Phone]">[Phone]</a></li>
+              <li><strong>Email:</strong> <a href="mailto:[Email]">[Email]</a></li>
+              <li><strong>Hours:</strong> [Working Hours]</li>
+            </ul>
+          </div>
+          <div class="sidebar-box">
+            <h2 class="sidebar-heading">Related services</h2>
+            <ul class="sidebar-links">
+              <li><a href="google-ads.html">Google Ads</a></li>
+              <li><a href="social-media-marketing.html">Social Media Marketing</a></li>
+              <li><a href="influencer-marketing.html">Influencer Marketing</a></li>
+              <li><a href="website-design.html">Website Design</a></li>
+              <li><a href="index.html">View All Services &rarr;</a></li>
+            </ul>
+          </div>
+        </aside>
       </div>
     </section>
   </main>

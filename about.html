@@ -12,10 +12,27 @@
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <p class="top-bar-info">Digital Marketing &amp; Web Agency &middot; [City] &middot; [Working Hours]</p>
+      <div class="top-bar-contact">
+        <a href="mailto:[Email]">[Email]</a>
+        <span class="top-bar-sep" aria-hidden="true">/</span>
+        <a href="tel:[Phone]">[Phone]</a>
+      </div>
+    </div>
+  </div>
+
   <header class="site-header">
     <div class="container header-inner">
       <div class="header-top">
-        <a class="brand-name" href="index.html">[Company Name]</a>
+        <a class="brand-link" href="index.html">
+          <svg class="brand-mark" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="2" y="3" width="8" height="18" rx="2" fill="currentColor"></rect>
+            <rect x="13" y="8" width="9" height="13" rx="2" fill="currentColor" opacity="0.55"></rect>
+          </svg>
+          <span class="brand-name">[Company Name]</span>
+        </a>
         <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
       </div>
       <nav id="site-nav" class="site-nav" aria-label="Main navigation">
@@ -24,21 +41,25 @@
           <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
           <li class="nav-item nav-dropdown">
             <a class="nav-link nav-dropdown-toggle" href="services/index.html" aria-haspopup="true">Services</a>
-            <ul class="dropdown-menu" aria-label="Services submenu">
-              <li><a href="services/index.html">All Services</a></li>
-              <li><a href="services/seo.html">Search Engine Optimization (SEO)</a></li>
-              <li><a href="services/local-seo-google-my-business.html">Local SEO &amp; Google My Business</a></li>
-              <li><a href="services/link-building.html">Link Building</a></li>
-              <li><a href="services/content-marketing.html">Content Marketing</a></li>
-              <li><a href="services/social-media-marketing.html">Social Media Marketing</a></li>
-              <li><a href="services/meta-ads.html">Meta Ads (Facebook &amp; Instagram)</a></li>
-              <li><a href="services/google-ads.html">Google Ads</a></li>
-              <li><a href="services/influencer-marketing.html">Influencer Marketing</a></li>
-              <li><a href="services/website-design.html">Website Design</a></li>
-              <li><a href="services/web-development.html">Web Development</a></li>
-              <li><a href="services/app-development.html">App Development (Android &amp; iOS)</a></li>
-              <li><a href="services/cyber-security.html">Cyber Security</a></li>
-            </ul>
+            <div class="dropdown-menu" aria-label="Services submenu">
+              <div class="dropdown-header">
+                <a class="dropdown-all-link" href="services/index.html">All Services Overview &rarr;</a>
+              </div>
+              <ul class="dropdown-list">
+                <li><a href="services/seo.html">Search Engine Optimization (SEO)</a></li>
+                <li><a href="services/local-seo-google-my-business.html">Local SEO &amp; Google My Business</a></li>
+                <li><a href="services/link-building.html">Link Building</a></li>
+                <li><a href="services/content-marketing.html">Content Marketing</a></li>
+                <li><a href="services/social-media-marketing.html">Social Media Marketing</a></li>
+                <li><a href="services/meta-ads.html">Meta Ads (Facebook &amp; Instagram)</a></li>
+                <li><a href="services/google-ads.html">Google Ads</a></li>
+                <li><a href="services/influencer-marketing.html">Influencer Marketing</a></li>
+                <li><a href="services/website-design.html">Website Design</a></li>
+                <li><a href="services/web-development.html">Web Development</a></li>
+                <li><a href="services/app-development.html">App Development (Android &amp; iOS)</a></li>
+                <li><a href="services/cyber-security.html">Cyber Security</a></li>
+              </ul>
+            </div>
           </li>
           <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
           <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
@@ -52,84 +73,124 @@
   </header>
 
   <main id="main-content">
-    <section class="page-intro">
+    <section class="page-intro page-intro-surface">
       <div class="container">
         <nav class="breadcrumb" aria-label="Breadcrumb">
           <a href="index.html">Home</a> / <span>About</span>
         </nav>
         <div class="intro-grid">
           <div>
+            <span class="eyebrow">Agency Overview</span>
             <h1>About [Company Name]</h1>
-            <p class="lead">[Company Name] is an independent digital marketing and web agency based in [City]. We work with local service businesses, online stores, and B2B companies that want reliable work without unnecessary complexity.</p>
-            <p>Instead of selling pre-packaged plans that sit untouched, we review what your business actually needs—whether that is fixing technical SEO issues, setting up accurate ad tracking, rebuilding a slow website, or securing your web server.</p>
+            <p class="lead">[Company Name] is an independent digital marketing and web agency based in [City]. We work with local service businesses, online stores, and B2B companies that want reliable execution without unnecessary complexity.</p>
+            <p>Instead of selling pre-packaged retainers that sit untouched, we inspect your actual website, analytics, and ad setup first so every hour goes toward work that moves leads or sales.</p>
           </div>
-          <figure class="image-placeholder">
-            <div class="placeholder-box" role="img" aria-label="Inside the [Company Name] office in [City]">
-              <span class="placeholder-title">Image Placeholder</span>
-              <span class="placeholder-meta">Alt text: Inside the [Company Name] office in [City]</span>
-              <span class="placeholder-note">Replace with a real photo of your workspace, storefront, or agency founders in [City] (saved in assets/images/).</span>
+          <figure class="media-frame">
+            <div class="media-frame-bar">
+              <span>[Address] &middot; [City]</span>
+              <span>Recommended: 1200 &times; 800 px</span>
             </div>
+            <div class="media-frame-canvas" role="img" aria-label="Inside the [Company Name] office in [City]">
+              <svg class="media-frame-icon" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"></rect>
+                <circle cx="8.5" cy="9.5" r="1.5" fill="currentColor"></circle>
+                <polyline points="4 17 10 12 14 15 17 13 20 17" fill="none" stroke="currentColor" stroke-width="1.5"></polyline>
+              </svg>
+              <span class="media-frame-title">Workspace Photo Placeholder</span>
+              <span class="media-frame-alt">Alt text: Inside the [Company Name] office in [City]</span>
+            </div>
+            <figcaption class="media-frame-caption">Replace with a real photo of your workspace, storefront, or founders in [City], saved inside <code>assets/images/</code>.</figcaption>
           </figure>
         </div>
       </div>
     </section>
 
-    <section class="section section-alt">
-      <div class="container content-narrow">
-        <h2>How we operate</h2>
-        <p>Good marketing and web work depend on clear communication, clean data, and steady follow-through. Every project we take on follows four basic rules:</p>
-        <ul class="plain-list">
-          <li><strong>You keep full ownership:</strong> Your domain registrar, hosting account, Google Analytics, Google Ads, Meta Business Manager, and source code always stay in accounts you control.</li>
-          <li><strong>Clear monthly scope:</strong> Before work begins, we agree on specific deliverables and priorities so you know where your budget goes.</li>
-          <li><strong>No inflated metrics:</strong> Monthly summaries focus on qualified inquiries, phone calls, sales conversions, and completed technical tasks.</li>
-          <li><strong>Clean, maintainable websites:</strong> We avoid bloated page builders and unnecessary scripts so your pages load quickly and remain easy to edit later.</li>
-        </ul>
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Standards</span>
+            <h2>Four principles we follow on every project</h2>
+            <p>Clear communication, clean conversion data, and full client ownership keep engagements straightforward.</p>
+          </div>
+        </div>
+        <ol class="process-grid">
+          <li class="process-step">
+            <span class="process-num">01</span>
+            <strong class="process-title">Full account ownership</strong>
+            <p>Domains, hosting, Google Analytics, Google Ads, Meta Business Manager, and source code stay registered to you.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-num">02</span>
+            <strong class="process-title">Clear monthly scope</strong>
+            <p>Specific deliverables and priorities are written down upfront so you know exactly what your budget covers.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-num">03</span>
+            <strong class="process-title">Honest metrics</strong>
+            <p>Monthly summaries report qualified inquiries, phone calls, sales conversions, and completed technical tasks.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-num">04</span>
+            <strong class="process-title">Maintainable code</strong>
+            <p>We avoid bloated page builders and heavy scripts so your website loads quickly and stays easy to update.</p>
+          </li>
+        </ol>
       </div>
     </section>
 
-    <section class="section">
+    <section class="section section-alt">
       <div class="container two-column">
         <div>
+          <span class="eyebrow">People</span>
           <h2>Our team</h2>
-          <p>Clients at [Company Name] work directly with the specialists doing the work rather than passing requests through layers of account coordinators.</p>
+          <p>Clients at [Company Name] speak directly with the marketers, designers, and engineers doing the work instead of going through layers of middle managers.</p>
           <div class="placeholder-block">
-            <p class="placeholder-kicker">Team Placeholder</p>
+            <p class="placeholder-kicker">Team Member Placeholder</p>
             <p><strong>[Founder / Lead Name] &mdash; [Role]</strong></p>
-            <p>Add real names, roles, and brief background notes for each team member once finalized. Do not include placeholder stock portraits.</p>
+            <p>Add real names, roles, and brief professional background notes here once finalized. Do not add stock portraits.</p>
           </div>
         </div>
         <div>
+          <span class="eyebrow">Industries</span>
           <h2>Who we work with</h2>
-          <p>From our office at [Address] in [City], we support regional businesses in person as well as remote clients across multiple industries:</p>
-          <ul class="plain-list">
-            <li>Local trades, clinics, legal practices, and home service providers</li>
-            <li>Retail businesses and e-commerce stores running Google Shopping and Meta catalogs</li>
-            <li>B2B firms looking for steady search traffic and lead generation</li>
-            <li>Growing organizations needing custom web applications, mobile apps, or security hardening</li>
+          <p>From our office at [Address] in [City], we support regional businesses locally as well as remote clients across multiple sectors:</p>
+          <ul class="check-list">
+            <li>Local trades, clinics, legal practices, and home-service providers in [City]</li>
+            <li>Retail stores and e-commerce brands running Google Shopping and Meta catalogs</li>
+            <li>B2B firms seeking steady search visibility and higher-intent lead capture</li>
+            <li>Organizations needing custom web builds, mobile apps, or website security audits</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section class="section section-alt">
+    <section class="section">
       <div class="container">
-        <h2>Client results and proof</h2>
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Verification</span>
+            <h2>Client results and proof</h2>
+          </div>
+        </div>
         <div class="placeholder-block">
           <p class="placeholder-kicker">Case Notes &amp; Testimonials Placeholder</p>
           <p><strong>[Verified Client Results Placeholder]</strong></p>
-          <p>Add documented client case summaries, before-and-after metrics from verified analytics accounts, or signed client testimonials here. Only publish numbers and client names you have explicit permission to share.</p>
+          <p>Add documented client case summaries, verified analytics milestones, or signed client testimonials here. Only publish numbers and client names you have explicit permission to share.</p>
         </div>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
-        <div class="cta-box">
-          <h2>Speak with [Company Name]</h2>
-          <p>Have questions about how we work or want us to review your current website and marketing accounts? Call us at <a href="tel:[Phone]">[Phone]</a> during [Working Hours] or send a note through our contact page.</p>
-          <div class="btn-row">
+        <div class="cta-box cta-grid">
+          <div>
+            <h2>Speak with [Company Name]</h2>
+            <p>Want us to review your current website, analytics, or ad accounts? Reach out online or call during [Working Hours].</p>
+          </div>
+          <div class="cta-actions">
             <a class="btn btn-primary" href="contact.html">Contact Us</a>
-            <a class="btn btn-secondary" href="services/index.html">Explore Services</a>
+            <span class="cta-direct">Call <a href="tel:[Phone]">[Phone]</a> &middot; <a href="mailto:[Email]">[Email]</a></span>
           </div>
         </div>
       </div>

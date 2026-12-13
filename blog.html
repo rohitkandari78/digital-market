@@ -12,10 +12,27 @@
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <p class="top-bar-info">Digital Marketing &amp; Web Agency &middot; [City] &middot; [Working Hours]</p>
+      <div class="top-bar-contact">
+        <a href="mailto:[Email]">[Email]</a>
+        <span class="top-bar-sep" aria-hidden="true">/</span>
+        <a href="tel:[Phone]">[Phone]</a>
+      </div>
+    </div>
+  </div>
+
   <header class="site-header">
     <div class="container header-inner">
       <div class="header-top">
-        <a class="brand-name" href="index.html">[Company Name]</a>
+        <a class="brand-link" href="index.html">
+          <svg class="brand-mark" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="2" y="3" width="8" height="18" rx="2" fill="currentColor"></rect>
+            <rect x="13" y="8" width="9" height="13" rx="2" fill="currentColor" opacity="0.55"></rect>
+          </svg>
+          <span class="brand-name">[Company Name]</span>
+        </a>
         <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
       </div>
       <nav id="site-nav" class="site-nav" aria-label="Main navigation">
@@ -24,21 +41,25 @@
           <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
           <li class="nav-item nav-dropdown">
             <a class="nav-link nav-dropdown-toggle" href="services/index.html" aria-haspopup="true">Services</a>
-            <ul class="dropdown-menu" aria-label="Services submenu">
-              <li><a href="services/index.html">All Services</a></li>
-              <li><a href="services/seo.html">Search Engine Optimization (SEO)</a></li>
-              <li><a href="services/local-seo-google-my-business.html">Local SEO &amp; Google My Business</a></li>
-              <li><a href="services/link-building.html">Link Building</a></li>
-              <li><a href="services/content-marketing.html">Content Marketing</a></li>
-              <li><a href="services/social-media-marketing.html">Social Media Marketing</a></li>
-              <li><a href="services/meta-ads.html">Meta Ads (Facebook &amp; Instagram)</a></li>
-              <li><a href="services/google-ads.html">Google Ads</a></li>
-              <li><a href="services/influencer-marketing.html">Influencer Marketing</a></li>
-              <li><a href="services/website-design.html">Website Design</a></li>
-              <li><a href="services/web-development.html">Web Development</a></li>
-              <li><a href="services/app-development.html">App Development (Android &amp; iOS)</a></li>
-              <li><a href="services/cyber-security.html">Cyber Security</a></li>
-            </ul>
+            <div class="dropdown-menu" aria-label="Services submenu">
+              <div class="dropdown-header">
+                <a class="dropdown-all-link" href="services/index.html">All Services Overview &rarr;</a>
+              </div>
+              <ul class="dropdown-list">
+                <li><a href="services/seo.html">Search Engine Optimization (SEO)</a></li>
+                <li><a href="services/local-seo-google-my-business.html">Local SEO &amp; Google My Business</a></li>
+                <li><a href="services/link-building.html">Link Building</a></li>
+                <li><a href="services/content-marketing.html">Content Marketing</a></li>
+                <li><a href="services/social-media-marketing.html">Social Media Marketing</a></li>
+                <li><a href="services/meta-ads.html">Meta Ads (Facebook &amp; Instagram)</a></li>
+                <li><a href="services/google-ads.html">Google Ads</a></li>
+                <li><a href="services/influencer-marketing.html">Influencer Marketing</a></li>
+                <li><a href="services/website-design.html">Website Design</a></li>
+                <li><a href="services/web-development.html">Web Development</a></li>
+                <li><a href="services/app-development.html">App Development (Android &amp; iOS)</a></li>
+                <li><a href="services/cyber-security.html">Cyber Security</a></li>
+              </ul>
+            </div>
           </li>
           <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
           <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
@@ -52,53 +73,84 @@
   </header>
 
   <main id="main-content">
-    <section class="page-intro">
+    <section class="page-intro page-intro-surface">
       <div class="container content-narrow">
         <nav class="breadcrumb" aria-label="Breadcrumb">
           <a href="index.html">Home</a> / <span>Blog</span>
         </nav>
+        <span class="eyebrow">Notes &amp; Checklists</span>
         <h1>Blog &amp; Practical Guides</h1>
         <p class="lead">Plain-English checklists and notes written by [Company Name] to help business owners understand search, paid ads, websites, and security.</p>
       </div>
     </section>
 
     <section class="section">
-      <div class="container content-narrow">
-        <h2>Articles and starter notes</h2>
-        <div class="placeholder-block">
-          <p class="placeholder-kicker">Publishing Note</p>
-          <p>Replace the date and author placeholders below when publishing full articles. You can link each summary to individual article pages or a blog platform as you add posts.</p>
+      <div class="container service-layout">
+        <div class="service-main">
+          <h2>Articles and starter notes</h2>
+          <div class="placeholder-block">
+            <p class="placeholder-kicker">Publishing Note</p>
+            <p>Replace the date and author placeholders below when publishing full articles. You can link each summary to individual article pages or a blog CMS as you publish posts.</p>
+          </div>
+
+          <div class="blog-list">
+            <article class="blog-entry">
+              <span class="topic-tag">Paid Search</span>
+              <h3>What to check before running Google Ads for a local business</h3>
+              <p class="blog-meta">Published: [Publish Date] &middot; Author: [Author Name]</p>
+              <p>Before spending on clicks, verify that conversion tracking records phone calls and contact form submissions accurately, negative keywords are added, and your landing page states your city and services clearly.</p>
+              <p>Related service: <a href="services/google-ads.html">Google Ads</a></p>
+            </article>
+
+            <article class="blog-entry">
+              <span class="topic-tag">Local SEO</span>
+              <h3>Why Google Business Profile details affect local map visibility</h3>
+              <p class="blog-meta">Published: [Publish Date] &middot; Author: [Author Name]</p>
+              <p>Consistent business name, address, phone number, primary categories, and accurate opening hours help search engines match your listing to nearby searches in [City].</p>
+              <p>Related service: <a href="services/local-seo-google-my-business.html">Local SEO &amp; Google My Business</a></p>
+            </article>
+
+            <article class="blog-entry">
+              <span class="topic-tag">Paid Social</span>
+              <h3>Meta Pixel and Conversions API: why both matter for Facebook and Instagram ads</h3>
+              <p class="blog-meta">Published: [Publish Date] &middot; Author: [Author Name]</p>
+              <p>Browser privacy settings often block standard tracking scripts. Pairing the Meta Pixel with server-side Conversions API helps ad accounts report purchases and leads more reliably.</p>
+              <p>Related service: <a href="services/meta-ads.html">Meta Ads (Facebook &amp; Instagram)</a></p>
+            </article>
+
+            <article class="blog-entry">
+              <span class="topic-tag">Security</span>
+              <h3>Five basic website security checks every business should run monthly</h3>
+              <p class="blog-meta">Published: [Publish Date] &middot; Author: [Author Name]</p>
+              <p>Checking SSL certificates, reviewing admin user accounts, applying software updates, testing automated backups, and enforcing two-factor authentication prevent most common site outages.</p>
+              <p>Related service: <a href="services/cyber-security.html">Cyber Security</a></p>
+            </article>
+          </div>
         </div>
 
-        <div class="blog-list">
-          <article class="blog-entry">
-            <h3>What to check before running Google Ads for a local business</h3>
-            <p class="blog-meta">Category: Paid Search &middot; Published: [Publish Date] &middot; Author: [Author Name]</p>
-            <p>Before spending on clicks, verify that conversion tracking records phone calls and contact form submissions accurately, negative keywords are added, and your landing page states your city and services clearly.</p>
-            <p>Related service: <a href="services/google-ads.html">Google Ads</a></p>
-          </article>
-
-          <article class="blog-entry">
-            <h3>Why Google Business Profile details affect local map visibility</h3>
-            <p class="blog-meta">Category: Local SEO &middot; Published: [Publish Date] &middot; Author: [Author Name]</p>
-            <p>Consistent business name, address, phone number, primary categories, and accurate opening hours help search engines match your listing to nearby searches in [City].</p>
-            <p>Related service: <a href="services/local-seo-google-my-business.html">Local SEO &amp; Google My Business</a></p>
-          </article>
-
-          <article class="blog-entry">
-            <h3>Meta Pixel and Conversions API: why both matter for Facebook and Instagram ads</h3>
-            <p class="blog-meta">Category: Paid Social &middot; Published: [Publish Date] &middot; Author: [Author Name]</p>
-            <p>Browser privacy settings often block standard tracking scripts. Pairing the Meta Pixel with server-side Conversions API helps ad accounts report purchases and leads more reliably.</p>
-            <p>Related service: <a href="services/meta-ads.html">Meta Ads (Facebook &amp; Instagram)</a></p>
-          </article>
-
-          <article class="blog-entry">
-            <h3>Five basic website security checks every business should run monthly</h3>
-            <p class="blog-meta">Category: Security &middot; Published: [Publish Date] &middot; Author: [Author Name]</p>
-            <p>Checking SSL certificates, reviewing admin user accounts, applying software updates, testing automated backups, and enforcing two-factor authentication prevent most common site outages.</p>
-            <p>Related service: <a href="services/cyber-security.html">Cyber Security</a></p>
-          </article>
-        </div>
+        <aside class="service-sidebar" aria-label="Blog topics and contact">
+          <div class="sidebar-box sidebar-box-tinted">
+            <h2 class="sidebar-heading">Need help with these topics?</h2>
+            <p>Ask [Company Name] about an audit for your website, Google Ads, Meta tracking, or security setup.</p>
+            <a class="btn btn-primary btn-block" href="contact.html">Contact Us</a>
+            <ul class="sidebar-contact">
+              <li><strong>Phone:</strong> <a href="tel:[Phone]">[Phone]</a></li>
+              <li><strong>Email:</strong> <a href="mailto:[Email]">[Email]</a></li>
+              <li><strong>Hours:</strong> [Working Hours]</li>
+            </ul>
+          </div>
+          <div class="sidebar-box">
+            <h2 class="sidebar-heading">Key guides &amp; services</h2>
+            <ul class="sidebar-links">
+              <li><a href="services/seo.html">Search Engine Optimization (SEO)</a></li>
+              <li><a href="services/local-seo-google-my-business.html">Local SEO &amp; Google My Business</a></li>
+              <li><a href="services/google-ads.html">Google Ads</a></li>
+              <li><a href="services/meta-ads.html">Meta Ads (Facebook &amp; Instagram)</a></li>
+              <li><a href="services/cyber-security.html">Cyber Security</a></li>
+              <li><a href="services/index.html">View All 12 Services &rarr;</a></li>
+            </ul>
+          </div>
+        </aside>
       </div>
     </section>
 
@@ -143,12 +195,14 @@
 
     <section class="section">
       <div class="container">
-        <div class="cta-box">
-          <h2>Have a question about one of these topics?</h2>
-          <p>Reach out to [Company Name] at <a href="mailto:[Email]">[Email]</a> or call <a href="tel:[Phone]">[Phone]</a> during [Working Hours].</p>
-          <div class="btn-row">
+        <div class="cta-box cta-grid">
+          <div>
+            <h2>Have a question about one of these guides?</h2>
+            <p>Reach out to [Company Name] to discuss how these checks apply to your website or campaigns.</p>
+          </div>
+          <div class="cta-actions">
             <a class="btn btn-primary" href="contact.html">Contact Us</a>
-            <a class="btn btn-secondary" href="services/index.html">View All Services</a>
+            <span class="cta-direct">Call <a href="tel:[Phone]">[Phone]</a> &middot; <a href="mailto:[Email]">[Email]</a></span>
           </div>
         </div>
       </div>

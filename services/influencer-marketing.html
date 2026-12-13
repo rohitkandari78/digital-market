@@ -12,10 +12,27 @@
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <p class="top-bar-info">Digital Marketing &amp; Web Agency &middot; [City] &middot; [Working Hours]</p>
+      <div class="top-bar-contact">
+        <a href="mailto:[Email]">[Email]</a>
+        <span class="top-bar-sep" aria-hidden="true">/</span>
+        <a href="tel:[Phone]">[Phone]</a>
+      </div>
+    </div>
+  </div>
+
   <header class="site-header">
     <div class="container header-inner">
       <div class="header-top">
-        <a class="brand-name" href="../index.html">[Company Name]</a>
+        <a class="brand-link" href="../index.html">
+          <svg class="brand-mark" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="2" y="3" width="8" height="18" rx="2" fill="currentColor"></rect>
+            <rect x="13" y="8" width="9" height="13" rx="2" fill="currentColor" opacity="0.55"></rect>
+          </svg>
+          <span class="brand-name">[Company Name]</span>
+        </a>
         <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
       </div>
       <nav id="site-nav" class="site-nav" aria-label="Main navigation">
@@ -24,21 +41,25 @@
           <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
           <li class="nav-item nav-dropdown">
             <a class="nav-link nav-dropdown-toggle" href="../services/index.html" aria-haspopup="true">Services</a>
-            <ul class="dropdown-menu" aria-label="Services submenu">
-              <li><a href="../services/index.html">All Services</a></li>
-              <li><a href="../services/seo.html">Search Engine Optimization (SEO)</a></li>
-              <li><a href="../services/local-seo-google-my-business.html">Local SEO &amp; Google My Business</a></li>
-              <li><a href="../services/link-building.html">Link Building</a></li>
-              <li><a href="../services/content-marketing.html">Content Marketing</a></li>
-              <li><a href="../services/social-media-marketing.html">Social Media Marketing</a></li>
-              <li><a href="../services/meta-ads.html">Meta Ads (Facebook &amp; Instagram)</a></li>
-              <li><a href="../services/google-ads.html">Google Ads</a></li>
-              <li><a href="../services/influencer-marketing.html">Influencer Marketing</a></li>
-              <li><a href="../services/website-design.html">Website Design</a></li>
-              <li><a href="../services/web-development.html">Web Development</a></li>
-              <li><a href="../services/app-development.html">App Development (Android &amp; iOS)</a></li>
-              <li><a href="../services/cyber-security.html">Cyber Security</a></li>
-            </ul>
+            <div class="dropdown-menu" aria-label="Services submenu">
+              <div class="dropdown-header">
+                <a class="dropdown-all-link" href="../services/index.html">All Services Overview &rarr;</a>
+              </div>
+              <ul class="dropdown-list">
+                <li><a href="../services/seo.html">Search Engine Optimization (SEO)</a></li>
+                <li><a href="../services/local-seo-google-my-business.html">Local SEO &amp; Google My Business</a></li>
+                <li><a href="../services/link-building.html">Link Building</a></li>
+                <li><a href="../services/content-marketing.html">Content Marketing</a></li>
+                <li><a href="../services/social-media-marketing.html">Social Media Marketing</a></li>
+                <li><a href="../services/meta-ads.html">Meta Ads (Facebook &amp; Instagram)</a></li>
+                <li><a href="../services/google-ads.html">Google Ads</a></li>
+                <li><a href="../services/influencer-marketing.html">Influencer Marketing</a></li>
+                <li><a href="../services/website-design.html">Website Design</a></li>
+                <li><a href="../services/web-development.html">Web Development</a></li>
+                <li><a href="../services/app-development.html">App Development (Android &amp; iOS)</a></li>
+                <li><a href="../services/cyber-security.html">Cyber Security</a></li>
+              </ul>
+            </div>
           </li>
           <li class="nav-item"><a class="nav-link" href="../blog.html">Blog</a></li>
           <li class="nav-item"><a class="nav-link" href="../contact.html">Contact</a></li>
@@ -52,99 +73,132 @@
   </header>
 
   <main id="main-content">
-    <section class="page-intro">
-      <div class="container content-narrow">
+    <section class="page-intro page-intro-surface">
+      <div class="container">
         <nav class="breadcrumb" aria-label="Breadcrumb">
           <a href="../index.html">Home</a> / <a href="../services/index.html">Services</a> / <span>Influencer Marketing</span>
         </nav>
+        <span class="eyebrow">Creator Partnerships</span>
         <h1>Influencer Marketing</h1>
         <p class="lead">Organized creator partnerships built around real audience fit, clear campaign briefs, and measurable link or discount-code tracking.</p>
         <p>[Company Name] vets local and niche creators manually so your budget goes to accounts with genuine engagement rather than inflated follower counts.</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container content-narrow">
-        <h2>What is included</h2>
-        <p>We manage creator partnerships from initial shortlist through post-campaign summary:</p>
-        <ul class="plain-list">
-          <li>Campaign goal setting, deliverable list, and creator budget planning</li>
-          <li>Manual creator research and vetting (audience location, comment quality, and past sponsored posts)</li>
-          <li>Direct outreach, rate negotiation, and simple written deliverable agreements</li>
-          <li>Clear creative briefs covering product talking points, usage rights, and sponsorship disclosure rules</li>
-          <li>Product shipping coordination and draft review before posts go live</li>
-          <li>Unique UTM links and promo codes to track website traffic and orders by creator</li>
-          <li>Post-campaign summary showing deliverables published, clicks, and sales or inquiries recorded</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section section-alt">
-      <div class="container content-narrow">
-        <h2>Our process</h2>
-        <ol class="step-list">
-          <li>
-            <strong>Offer and target profile</strong>
-            We agree on the product or service you want to promote, your target region such as [City], and what action you want viewers to take.
-          </li>
-          <li>
-            <strong>Creator vetting and shortlist</strong>
-            We review potential creators by hand, check engagement authenticity, and send you a shortlist with fee estimates for approval.
-          </li>
-          <li>
-            <strong>Briefing, agreements, and review</strong>
-            We confirm rates and deadlines in writing, share your talking points and tracking links, and review draft content before publication.
-          </li>
-          <li>
-            <strong>Tracking and wrap-up report</strong>
-            After posts go live, we compile links, screenshots, traffic, and coupon redemptions so you know which creators brought real returns.
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container content-narrow">
-        <h2>Who this is for</h2>
-        <p>Creator campaigns work best when your product or venue is easy to demonstrate visually and has reliable landing pages ready for incoming traffic.</p>
-        <ul class="plain-list">
-          <li>Consumer products, food brands, hospitality businesses, and local venues in [City]</li>
-          <li>E-commerce stores wanting authentic product demonstrations they can also license for paid ads</li>
-          <li>Businesses launching seasonal offers or new locations that need targeted local awareness</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section section-alt">
-      <div class="container content-narrow">
-        <h2>Frequently asked questions</h2>
-        <div class="faq-list">
-          <article class="faq-item">
-            <h3>Do we need a large budget for huge celebrity accounts?</h3>
-            <p>Usually no. Smaller local or niche creators with active, relevant audiences often cost far less and produce stronger clicks and store visits than broad high-follower accounts.</p>
-          </article>
-          <article class="faq-item">
-            <h3>How do you check whether a creator's followers are real?</h3>
-            <p>We review comment patterns, view-to-follower ratios across recent posts, and audience geography rather than relying on follower counts alone.</p>
-          </article>
-          <article class="faq-item">
-            <h3>Can we reuse creator videos inside our Meta Ads?</h3>
-            <p>Yes, if usage rights are negotiated upfront. We include clear licensing terms in creator agreements whenever you plan to run their content in paid ads.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="cta-box">
-          <h2>Planning a creator campaign?</h2>
-          <p>Share your product, target market, and timeline with [Company Name]. Call <a href="tel:[Phone]">[Phone]</a> or contact us online to discuss options.</p>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="../contact.html">Contact Us</a>
-            <a class="btn btn-secondary" href="../services/index.html">All Services</a>
+        <div class="meta-strip">
+          <div class="meta-item">
+            <span class="meta-label">Engagement</span>
+            <span class="meta-value">Campaign-Based or Quarterly</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Vetting</span>
+            <span class="meta-value">Manual Engagement Checks</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Tracking</span>
+            <span class="meta-value">UTM Links &amp; Promo Codes</span>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container service-layout">
+        <div class="service-main">
+          <div class="service-block">
+            <h2>What is included</h2>
+            <p>We manage creator partnerships from initial shortlist through post-campaign summary:</p>
+            <ul class="check-list">
+              <li>Campaign goal setting, deliverable list, and creator budget planning</li>
+              <li>Manual creator research and vetting (audience location, comment quality, and past sponsored posts)</li>
+              <li>Direct outreach, rate negotiation, and simple written deliverable agreements</li>
+              <li>Clear creative briefs covering product talking points, usage rights, and sponsorship disclosure rules</li>
+              <li>Product shipping coordination and draft review before posts go live</li>
+              <li>Unique UTM links and promo codes to track website traffic and orders by creator</li>
+              <li>Post-campaign summary showing deliverables published, clicks, and sales or inquiries recorded</li>
+            </ul>
+          </div>
+
+          <div class="service-block">
+            <h2>Our process</h2>
+            <ol class="step-list">
+              <li>
+                <strong>Offer and target profile</strong>
+                We agree on the product or service you want to promote, your target region such as [City], and what action you want viewers to take.
+              </li>
+              <li>
+                <strong>Creator vetting and shortlist</strong>
+                We review potential creators by hand, check engagement authenticity, and send you a shortlist with fee estimates for approval.
+              </li>
+              <li>
+                <strong>Briefing, agreements, and review</strong>
+                We confirm rates and deadlines in writing, share your talking points and tracking links, and review draft content before publication.
+              </li>
+              <li>
+                <strong>Tracking and wrap-up report</strong>
+                After posts go live, we compile links, screenshots, traffic, and coupon redemptions so you know which creators brought real returns.
+              </li>
+            </ol>
+          </div>
+
+          <div class="service-block">
+            <h2>Who this is for</h2>
+            <p>Creator campaigns work best when your product or venue is easy to demonstrate visually and has reliable landing pages ready for incoming traffic.</p>
+            <ul class="plain-list">
+              <li>Consumer products, food brands, hospitality businesses, and local venues in [City]</li>
+              <li>E-commerce stores wanting authentic product demonstrations they can also license for paid ads</li>
+              <li>Businesses launching seasonal offers or new locations that need targeted local awareness</li>
+            </ul>
+          </div>
+
+          <div class="service-block">
+            <h2>Frequently asked questions</h2>
+            <div class="faq-list">
+              <article class="faq-item">
+                <h3>Do we need a large budget for huge celebrity accounts?</h3>
+                <p>Usually no. Smaller local or niche creators with active, relevant audiences often cost far less and produce stronger clicks and store visits than broad high-follower accounts.</p>
+              </article>
+              <article class="faq-item">
+                <h3>How do you check whether a creator's followers are real?</h3>
+                <p>We review comment patterns, view-to-follower ratios across recent posts, and audience geography rather than relying on follower counts alone.</p>
+              </article>
+              <article class="faq-item">
+                <h3>Can we reuse creator videos inside our Meta Ads?</h3>
+                <p>Yes, if usage rights are negotiated upfront. We include clear licensing terms in creator agreements whenever you plan to run their content in paid ads.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="cta-box cta-grid">
+            <div>
+              <h2>Planning a creator campaign?</h2>
+              <p>Share your product, target market, and timeline with [Company Name] to discuss creator options and tracking.</p>
+            </div>
+            <div class="cta-actions">
+              <a class="btn btn-primary" href="../contact.html">Contact Us</a>
+              <span class="cta-direct">Call <a href="tel:[Phone]">[Phone]</a> &middot; [Working Hours]</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="service-sidebar" aria-label="Service summary and related links">
+          <div class="sidebar-box sidebar-box-tinted">
+            <h2 class="sidebar-heading">Plan creator outreach</h2>
+            <p>Tell us your target audience, product details, and launch window.</p>
+            <a class="btn btn-primary btn-block" href="../contact.html">Discuss a Campaign</a>
+            <ul class="sidebar-contact">
+              <li><strong>Phone:</strong> <a href="tel:[Phone]">[Phone]</a></li>
+              <li><strong>Email:</strong> <a href="mailto:[Email]">[Email]</a></li>
+              <li><strong>Hours:</strong> [Working Hours]</li>
+            </ul>
+          </div>
+          <div class="sidebar-box">
+            <h2 class="sidebar-heading">Related services</h2>
+            <ul class="sidebar-links">
+              <li><a href="social-media-marketing.html">Social Media Marketing</a></li>
+              <li><a href="meta-ads.html">Meta Ads (Facebook &amp; Instagram)</a></li>
+              <li><a href="content-marketing.html">Content Marketing</a></li>
+              <li><a href="index.html">View All Services &rarr;</a></li>
+            </ul>
+          </div>
+        </aside>
       </div>
     </section>
   </main>

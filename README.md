@@ -5,7 +5,7 @@ Static multi-page website for [Company Name], built with plain HTML5, CSS3, and 
 ## Folder Structure
 
 ```text
-digital-marketing-website/
+digital-market/
 ├── index.html
 ├── about.html
 ├── contact.html

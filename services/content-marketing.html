@@ -12,10 +12,27 @@
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <p class="top-bar-info">Digital Marketing &amp; Web Agency &middot; [City] &middot; [Working Hours]</p>
+      <div class="top-bar-contact">
+        <a href="mailto:[Email]">[Email]</a>
+        <span class="top-bar-sep" aria-hidden="true">/</span>
+        <a href="tel:[Phone]">[Phone]</a>
+      </div>
+    </div>
+  </div>
+
   <header class="site-header">
     <div class="container header-inner">
       <div class="header-top">
-        <a class="brand-name" href="../index.html">[Company Name]</a>
+        <a class="brand-link" href="../index.html">
+          <svg class="brand-mark" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="2" y="3" width="8" height="18" rx="2" fill="currentColor"></rect>
+            <rect x="13" y="8" width="9" height="13" rx="2" fill="currentColor" opacity="0.55"></rect>
+          </svg>
+          <span class="brand-name">[Company Name]</span>
+        </a>
         <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
       </div>
       <nav id="site-nav" class="site-nav" aria-label="Main navigation">
@@ -24,21 +41,25 @@
           <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
           <li class="nav-item nav-dropdown">
             <a class="nav-link nav-dropdown-toggle" href="../services/index.html" aria-haspopup="true">Services</a>
-            <ul class="dropdown-menu" aria-label="Services submenu">
-              <li><a href="../services/index.html">All Services</a></li>
-              <li><a href="../services/seo.html">Search Engine Optimization (SEO)</a></li>
-              <li><a href="../services/local-seo-google-my-business.html">Local SEO &amp; Google My Business</a></li>
-              <li><a href="../services/link-building.html">Link Building</a></li>
-              <li><a href="../services/content-marketing.html">Content Marketing</a></li>
-              <li><a href="../services/social-media-marketing.html">Social Media Marketing</a></li>
-              <li><a href="../services/meta-ads.html">Meta Ads (Facebook &amp; Instagram)</a></li>
-              <li><a href="../services/google-ads.html">Google Ads</a></li>
-              <li><a href="../services/influencer-marketing.html">Influencer Marketing</a></li>
-              <li><a href="../services/website-design.html">Website Design</a></li>
-              <li><a href="../services/web-development.html">Web Development</a></li>
-              <li><a href="../services/app-development.html">App Development (Android &amp; iOS)</a></li>
-              <li><a href="../services/cyber-security.html">Cyber Security</a></li>
-            </ul>
+            <div class="dropdown-menu" aria-label="Services submenu">
+              <div class="dropdown-header">
+                <a class="dropdown-all-link" href="../services/index.html">All Services Overview &rarr;</a>
+              </div>
+              <ul class="dropdown-list">
+                <li><a href="../services/seo.html">Search Engine Optimization (SEO)</a></li>
+                <li><a href="../services/local-seo-google-my-business.html">Local SEO &amp; Google My Business</a></li>
+                <li><a href="../services/link-building.html">Link Building</a></li>
+                <li><a href="../services/content-marketing.html">Content Marketing</a></li>
+                <li><a href="../services/social-media-marketing.html">Social Media Marketing</a></li>
+                <li><a href="../services/meta-ads.html">Meta Ads (Facebook &amp; Instagram)</a></li>
+                <li><a href="../services/google-ads.html">Google Ads</a></li>
+                <li><a href="../services/influencer-marketing.html">Influencer Marketing</a></li>
+                <li><a href="../services/website-design.html">Website Design</a></li>
+                <li><a href="../services/web-development.html">Web Development</a></li>
+                <li><a href="../services/app-development.html">App Development (Android &amp; iOS)</a></li>
+                <li><a href="../services/cyber-security.html">Cyber Security</a></li>
+              </ul>
+            </div>
           </li>
           <li class="nav-item"><a class="nav-link" href="../blog.html">Blog</a></li>
           <li class="nav-item"><a class="nav-link" href="../contact.html">Contact</a></li>
@@ -52,99 +73,133 @@
   </header>
 
   <main id="main-content">
-    <section class="page-intro">
-      <div class="container content-narrow">
+    <section class="page-intro page-intro-surface">
+      <div class="container">
         <nav class="breadcrumb" aria-label="Breadcrumb">
           <a href="../index.html">Home</a> / <a href="../services/index.html">Services</a> / <span>Content Marketing</span>
         </nav>
+        <span class="eyebrow">Editorial &amp; Copy</span>
         <h1>Content Marketing</h1>
         <p class="lead">Plain-spoken service pages, buyer guides, and articles built around the real questions your prospects ask before reaching out.</p>
         <p>[Company Name] plans and writes content with your subject-matter experts so pages read accurately and support search and sales conversations.</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container content-narrow">
-        <h2>What is included</h2>
-        <p>We handle topic planning, interviewing, writing, and publishing support across your site:</p>
-        <ul class="plain-list">
-          <li>Audit of existing website copy, blog posts, and outdated pages</li>
-          <li>Topic and search-intent research based on sales questions and Search Console data</li>
-          <li>Quarterly editorial calendar showing planned pages, target topics, and publication dates</li>
-          <li>Service page rewriting so visitors understand scope, pricing factors, and next steps quickly</li>
-          <li>Educational blog posts, checklists, and comparison guides formatted with clear headings</li>
-          <li>Internal linking from informational articles to relevant service and contact pages</li>
-          <li>Refreshing older posts that receive impressions but need clearer answers or updated facts</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section section-alt">
-      <div class="container content-narrow">
-        <h2>Our process</h2>
-        <ol class="step-list">
-          <li>
-            <strong>Content review and topic research</strong>
-            We check what pages currently attract visitors, talk with your team about common customer objections, and list high-priority topics.
-          </li>
-          <li>
-            <strong>Briefs and interviews</strong>
-            We prepare concise outlines and conduct short calls with your staff so every draft reflects genuine industry experience.
-          </li>
-          <li>
-            <strong>Writing, editing, and review</strong>
-            We write in clear, direct English without filler, then send drafts for your technical accuracy check and sign-off.
-          </li>
-          <li>
-            <strong>Publishing and performance tracking</strong>
-            We format and publish approved pieces with proper headings and internal links, then monitor search traffic and inquiries.
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container content-narrow">
-        <h2>Who this is for</h2>
-        <p>Content marketing makes sense when buyers need clear information before booking a call or placing an order.</p>
-        <ul class="plain-list">
-          <li>B2B firms and professional services explaining technical or multi-step offerings</li>
-          <li>Local businesses that have sparse website copy or an inactive blog</li>
-          <li>Companies whose sales team answers the same pre-purchase questions repeatedly by email</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section section-alt">
-      <div class="container content-narrow">
-        <h2>Frequently asked questions</h2>
-        <div class="faq-list">
-          <article class="faq-item">
-            <h3>Do we need to publish multiple blog posts every week?</h3>
-            <p>No. For most small and mid-sized businesses, publishing two to four well-researched, genuinely useful articles or updated service pages each month is far more effective than publishing daily filler.</p>
-          </article>
-          <article class="faq-item">
-            <h3>How do you write accurately about specialized industries?</h3>
-            <p>We interview your team for 15 to 30 minutes per topic or batch of topics, verify terminology against your materials, and send every draft for your review before it goes live.</p>
-          </article>
-          <article class="faq-item">
-            <h3>Can you rewrite our existing service pages before writing blog posts?</h3>
-            <p>Yes. Fixing core service pages and landing pages first is usually our top priority because those pages convert visitors into leads.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="cta-box">
-          <h2>Want clearer copy across your website?</h2>
-          <p>Share your website with [Company Name] and let us know what your customers ask most often. Call <a href="tel:[Phone]">[Phone]</a> or send a note online.</p>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="../contact.html">Contact Us</a>
-            <a class="btn btn-secondary" href="../services/index.html">All Services</a>
+        <div class="meta-strip">
+          <div class="meta-item">
+            <span class="meta-label">Engagement</span>
+            <span class="meta-value">Monthly Calendar or Batch</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Review Process</span>
+            <span class="meta-value">Client Approval Before Publish</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Ownership</span>
+            <span class="meta-value">100% Client-Owned Content</span>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container service-layout">
+        <div class="service-main">
+          <div class="service-block">
+            <h2>What is included</h2>
+            <p>We handle topic planning, interviewing, writing, and publishing support across your site:</p>
+            <ul class="check-list">
+              <li>Audit of existing website copy, blog posts, and outdated pages</li>
+              <li>Topic and search-intent research based on sales questions and Search Console data</li>
+              <li>Quarterly editorial calendar showing planned pages, target topics, and publication dates</li>
+              <li>Service page rewriting so visitors understand scope, pricing factors, and next steps quickly</li>
+              <li>Educational blog posts, checklists, and comparison guides formatted with clear headings</li>
+              <li>Internal linking from informational articles to relevant service and contact pages</li>
+              <li>Refreshing older posts that receive impressions but need clearer answers or updated facts</li>
+            </ul>
+          </div>
+
+          <div class="service-block">
+            <h2>Our process</h2>
+            <ol class="step-list">
+              <li>
+                <strong>Content review and topic research</strong>
+                We check what pages currently attract visitors, talk with your team about common customer objections, and list high-priority topics.
+              </li>
+              <li>
+                <strong>Briefs and interviews</strong>
+                We prepare concise outlines and conduct short calls with your staff so every draft reflects genuine industry experience.
+              </li>
+              <li>
+                <strong>Writing, editing, and review</strong>
+                We write in clear, direct English without filler, then send drafts for your technical accuracy check and sign-off.
+              </li>
+              <li>
+                <strong>Publishing and performance tracking</strong>
+                We format and publish approved pieces with proper headings and internal links, then monitor search traffic and inquiries.
+              </li>
+            </ol>
+          </div>
+
+          <div class="service-block">
+            <h2>Who this is for</h2>
+            <p>Content marketing makes sense when buyers need clear information before booking a call or placing an order.</p>
+            <ul class="plain-list">
+              <li>B2B firms and professional services explaining technical or multi-step offerings</li>
+              <li>Local businesses that have sparse website copy or an inactive blog</li>
+              <li>Companies whose sales team answers the same pre-purchase questions repeatedly by email</li>
+            </ul>
+          </div>
+
+          <div class="service-block">
+            <h2>Frequently asked questions</h2>
+            <div class="faq-list">
+              <article class="faq-item">
+                <h3>Do we need to publish multiple blog posts every week?</h3>
+                <p>No. For most small and mid-sized businesses, publishing two to four well-researched, genuinely useful articles or updated service pages each month is far more effective than publishing daily filler.</p>
+              </article>
+              <article class="faq-item">
+                <h3>How do you write accurately about specialized industries?</h3>
+                <p>We interview your team for 15 to 30 minutes per topic or batch of topics, verify terminology against your materials, and send every draft for your review before it goes live.</p>
+              </article>
+              <article class="faq-item">
+                <h3>Can you rewrite our existing service pages before writing blog posts?</h3>
+                <p>Yes. Fixing core service pages and landing pages first is usually our top priority because those pages convert visitors into leads.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="cta-box cta-grid">
+            <div>
+              <h2>Want clearer copy across your website?</h2>
+              <p>Share your website with [Company Name] and let us know what your customers ask most often.</p>
+            </div>
+            <div class="cta-actions">
+              <a class="btn btn-primary" href="../contact.html">Contact Us</a>
+              <span class="cta-direct">Call <a href="tel:[Phone]">[Phone]</a> &middot; [Working Hours]</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="service-sidebar" aria-label="Service summary and related links">
+          <div class="sidebar-box sidebar-box-tinted">
+            <h2 class="sidebar-heading">Plan your content</h2>
+            <p>Tell us which service pages or blog topics need priority attention first.</p>
+            <a class="btn btn-primary btn-block" href="../contact.html">Request Content Plan</a>
+            <ul class="sidebar-contact">
+              <li><strong>Phone:</strong> <a href="tel:[Phone]">[Phone]</a></li>
+              <li><strong>Email:</strong> <a href="mailto:[Email]">[Email]</a></li>
+              <li><strong>Hours:</strong> [Working Hours]</li>
+            </ul>
+          </div>
+          <div class="sidebar-box">
+            <h2 class="sidebar-heading">Related services</h2>
+            <ul class="sidebar-links">
+              <li><a href="seo.html">Search Engine Optimization (SEO)</a></li>
+              <li><a href="link-building.html">Link Building</a></li>
+              <li><a href="social-media-marketing.html">Social Media Marketing</a></li>
+              <li><a href="website-design.html">Website Design</a></li>
+              <li><a href="index.html">View All Services &rarr;</a></li>
+            </ul>
+          </div>
+        </aside>
       </div>
     </section>
   </main>

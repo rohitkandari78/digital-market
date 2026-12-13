@@ -12,10 +12,27 @@
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <p class="top-bar-info">Digital Marketing &amp; Web Agency &middot; [City] &middot; [Working Hours]</p>
+      <div class="top-bar-contact">
+        <a href="mailto:[Email]">[Email]</a>
+        <span class="top-bar-sep" aria-hidden="true">/</span>
+        <a href="tel:[Phone]">[Phone]</a>
+      </div>
+    </div>
+  </div>
+
   <header class="site-header">
     <div class="container header-inner">
       <div class="header-top">
-        <a class="brand-name" href="index.html">[Company Name]</a>
+        <a class="brand-link" href="index.html">
+          <svg class="brand-mark" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="2" y="3" width="8" height="18" rx="2" fill="currentColor"></rect>
+            <rect x="13" y="8" width="9" height="13" rx="2" fill="currentColor" opacity="0.55"></rect>
+          </svg>
+          <span class="brand-name">[Company Name]</span>
+        </a>
         <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
       </div>
       <nav id="site-nav" class="site-nav" aria-label="Main navigation">
@@ -24,21 +41,25 @@
           <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
           <li class="nav-item nav-dropdown">
             <a class="nav-link nav-dropdown-toggle" href="services/index.html" aria-haspopup="true">Services</a>
-            <ul class="dropdown-menu" aria-label="Services submenu">
-              <li><a href="services/index.html">All Services</a></li>
-              <li><a href="services/seo.html">Search Engine Optimization (SEO)</a></li>
-              <li><a href="services/local-seo-google-my-business.html">Local SEO &amp; Google My Business</a></li>
-              <li><a href="services/link-building.html">Link Building</a></li>
-              <li><a href="services/content-marketing.html">Content Marketing</a></li>
-              <li><a href="services/social-media-marketing.html">Social Media Marketing</a></li>
-              <li><a href="services/meta-ads.html">Meta Ads (Facebook &amp; Instagram)</a></li>
-              <li><a href="services/google-ads.html">Google Ads</a></li>
-              <li><a href="services/influencer-marketing.html">Influencer Marketing</a></li>
-              <li><a href="services/website-design.html">Website Design</a></li>
-              <li><a href="services/web-development.html">Web Development</a></li>
-              <li><a href="services/app-development.html">App Development (Android &amp; iOS)</a></li>
-              <li><a href="services/cyber-security.html">Cyber Security</a></li>
-            </ul>
+            <div class="dropdown-menu" aria-label="Services submenu">
+              <div class="dropdown-header">
+                <a class="dropdown-all-link" href="services/index.html">All Services Overview &rarr;</a>
+              </div>
+              <ul class="dropdown-list">
+                <li><a href="services/seo.html">Search Engine Optimization (SEO)</a></li>
+                <li><a href="services/local-seo-google-my-business.html">Local SEO &amp; Google My Business</a></li>
+                <li><a href="services/link-building.html">Link Building</a></li>
+                <li><a href="services/content-marketing.html">Content Marketing</a></li>
+                <li><a href="services/social-media-marketing.html">Social Media Marketing</a></li>
+                <li><a href="services/meta-ads.html">Meta Ads (Facebook &amp; Instagram)</a></li>
+                <li><a href="services/google-ads.html">Google Ads</a></li>
+                <li><a href="services/influencer-marketing.html">Influencer Marketing</a></li>
+                <li><a href="services/website-design.html">Website Design</a></li>
+                <li><a href="services/web-development.html">Web Development</a></li>
+                <li><a href="services/app-development.html">App Development (Android &amp; iOS)</a></li>
+                <li><a href="services/cyber-security.html">Cyber Security</a></li>
+              </ul>
+            </div>
           </li>
           <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
           <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
@@ -52,13 +73,14 @@
   </header>
 
   <main id="main-content">
-    <section class="page-intro">
+    <section class="page-intro page-intro-surface">
       <div class="container content-narrow">
         <nav class="breadcrumb" aria-label="Breadcrumb">
           <a href="index.html">Home</a> / <span>Contact</span>
         </nav>
+        <span class="eyebrow">Get In Touch</span>
         <h1>Contact [Company Name]</h1>
-        <p class="lead">Send us a message with your website URL and what you are looking to improve, or call us directly during [Working Hours].</p>
+        <p class="lead">Send us your website URL and what you are looking to improve, or call us directly during [Working Hours].</p>
       </div>
     </section>
 
@@ -111,7 +133,7 @@
               <textarea class="form-control" id="contact-message" name="message" rows="5" required></textarea>
             </div>
 
-            <button type="submit" class="btn btn-primary">Send Inquiry</button>
+            <button type="submit" class="btn btn-primary btn-block">Send Inquiry</button>
           </form>
         </div>
 
@@ -132,11 +154,11 @@
           <ol class="step-list">
             <li>
               <strong>Initial review</strong>
-              We read your message and review your current website or campaign links before getting back to you.
+              We read your message and review your website or ad links before getting back to you.
             </li>
             <li>
               <strong>Short introductory call</strong>
-              We schedule a brief call to confirm your goals, budget range, and timeline.
+              We schedule a focused call to confirm your goals, budget range, and practical timeline.
             </li>
             <li>
               <strong>Written proposal</strong>
