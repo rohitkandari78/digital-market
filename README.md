@@ -33,7 +33,8 @@ digital-market/
 │   │   ├── menu.js
 │   │   └── contact-form.js
 │   └── images/
-│       └── hk-tecq-logo.jpg
+│       ├── hk-tecq-logo.jpg
+│       └── blog-*.jpg
 ├── vercel.json
 └── README.md
 ```
