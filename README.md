@@ -39,23 +39,3 @@ digital-market/
 ├── vercel.json
 └── README.md
 ```
-
-## How to Open Locally
-
-1. Open `index.html` directly in any web browser.
-2. Or serve locally:
-
-```bash
-python3 -m http.server 8000
-```
-
-Then open `http://localhost:8000`.
-
-## Before Launching
-
-Replace the sample agency details across the HTML files with your own:
-
-- Agency details (`HK TECQ` / `Build Beyond Ordinary`)
-- Location (`Austin, TX`), address (`412 Congress Ave, Suite 300, Austin, TX 78701`), phone (`8630206886`), email (`yourmail.com`), and hours
-- Sample case metrics, testimonials, and leadership names in `index.html` and `about.html`
-- Form handler URL (`action="[FORM_ACTION_URL]"`) in `contact.html`
