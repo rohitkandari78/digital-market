@@ -1,11 +1,11 @@
-/* Components: buttons, hero highlights, media frames, service tiles, process blocks, sidebars, tables, forms, and FAQ */
+/* Components: buttons, breadcrumbs, media frames, directory rows, process columns, sidebars, tables, forms, and FAQ */
 
 .eyebrow {
   display: inline-block;
   font-size: 0.75rem;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.08em;
   color: var(--color-accent);
   margin-bottom: var(--space-1);
 }
@@ -165,7 +165,7 @@
   }
 }
 
-/* Framed image placeholder */
+/* Typographic framed image placeholder */
 
 .media-frame {
   background-color: var(--color-surface);
@@ -200,14 +200,18 @@
   min-height: 220px;
 }
 
-.media-frame-icon {
+.media-frame-kicker {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
   color: var(--color-accent);
-  margin-bottom: var(--space-1);
 }
 
 .media-frame-title {
   display: block;
   font-weight: 700;
+  font-size: 1.0625rem;
   color: var(--color-text);
 }
 
@@ -223,67 +227,68 @@
   color: var(--color-text-muted);
 }
 
-/* Editorial service directory tiles */
+/* Editorial service directory rows */
 
-.category-tag {
-  display: inline-block;
-  padding: 2px var(--space-1);
-  background-color: var(--color-accent-tint);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius);
-  font-size: 0.75rem;
+.category-index {
+  display: block;
+  font-size: 0.8125rem;
   font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
   color: var(--color-accent);
   margin-bottom: var(--space-1);
 }
 
-.service-tile {
-  display: block;
-  background-color: var(--color-bg);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius);
-  padding: var(--space-2) var(--space-3);
+.service-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--space-1) var(--space-2);
+  padding: var(--space-2);
+  border-bottom: 1px solid var(--color-border);
   text-decoration: none;
-}
-
-.service-tile:hover,
-.service-tile:focus-visible {
-  background-color: var(--color-accent-tint);
-  border-color: var(--color-accent);
-}
-
-.service-tile-head {
-  display: flex;
   align-items: baseline;
-  justify-content: space-between;
-  gap: var(--space-2);
-  margin-bottom: var(--space-1);
 }
 
-.service-tile-title {
+.service-row:hover,
+.service-row:focus-visible {
+  background-color: var(--color-accent-tint);
+}
+
+.service-row-title {
   font-weight: 700;
   color: var(--color-accent);
   font-size: 1rem;
 }
 
-.service-tile:hover .service-tile-title {
+.service-row:hover .service-row-title {
   color: var(--color-accent-hover);
 }
 
-.service-tile-arrow {
-  color: var(--color-accent);
-  font-weight: 700;
-  flex-shrink: 0;
-}
-
-.service-tile-desc {
-  display: block;
+.service-row-desc {
+  grid-column: 1 / -1;
   font-size: 0.9375rem;
   color: var(--color-text-muted);
   line-height: 1.5;
 }
 
-/* Four-step process grid */
+.service-row-arrow {
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+@media (min-width: 720px) {
+  .service-row {
+    grid-template-columns: 240px minmax(0, 1fr) auto;
+    gap: var(--space-3);
+    padding: var(--space-2) var(--space-2);
+  }
+
+  .service-row-desc {
+    grid-column: auto;
+  }
+}
+
+/* Open four-step editorial process columns */
 
 .process-grid {
   list-style: none;
@@ -291,25 +296,20 @@
   margin: 0;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: var(--space-2);
+  gap: var(--space-3);
 }
 
 .process-step {
-  background-color: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius);
-  padding: var(--space-3);
+  border-top: 1px solid var(--color-accent);
+  padding-top: var(--space-2);
 }
 
 .process-num {
-  display: inline-block;
-  font-size: 0.8125rem;
+  display: block;
+  font-size: 1.75rem;
   font-weight: 700;
+  line-height: 1;
   color: var(--color-accent);
-  background-color: var(--color-bg);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius);
-  padding: 2px var(--space-1);
   margin-bottom: var(--space-2);
 }
 
@@ -391,7 +391,7 @@
   text-decoration: underline;
 }
 
-/* Lists: plain bullets, structured check list, and numbered process steps */
+/* Lists: plain bullets, ruled checklist, and numbered process steps */
 
 .plain-list {
   padding-left: var(--space-3);
@@ -405,30 +405,12 @@
   list-style: none;
   padding: 0;
   margin: 0;
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius);
-  background-color: var(--color-bg);
+  border-top: 1px solid var(--color-border);
 }
 
 .check-list li {
-  position: relative;
-  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
+  padding: var(--space-2) 0;
   border-bottom: 1px solid var(--color-border);
-}
-
-.check-list li:last-child {
-  border-bottom: 0;
-}
-
-.check-list li::before {
-  content: "";
-  position: absolute;
-  left: var(--space-2);
-  top: 24px;
-  width: 8px;
-  height: 8px;
-  background-color: var(--color-accent);
-  border-radius: 2px;
 }
 
 .step-list {
@@ -460,19 +442,15 @@
   color: var(--color-accent);
 }
 
-/* Plain-text FAQ panels */
+/* Open editorial FAQ list */
 
 .faq-list {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: var(--space-2);
+  border-top: 1px solid var(--color-border);
 }
 
 .faq-item {
-  padding: var(--space-2) var(--space-3);
-  background-color: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius);
+  padding: var(--space-2) 0;
+  border-bottom: 1px solid var(--color-border);
 }
 
 .faq-item h3 {
@@ -543,7 +521,7 @@
   font-weight: 700;
   color: var(--color-accent);
   text-transform: uppercase;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.06em;
   margin-bottom: var(--space-1);
 }
 
