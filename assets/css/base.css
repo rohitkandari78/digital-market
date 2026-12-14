@@ -1,36 +1,40 @@
 /* Base design tokens, reset, and typography */
 
 :root {
-  --bg-page: #ffffff;
-  --bg-subtle: #f8fafc;
-  --bg-muted: #f1f5f9;
-  --bg-dark: #0b1324;
-  --bg-dark-elevated: #131f38;
+  color-scheme: dark;
+  --bg-page: #07070a;
+  --bg-subtle: #0f0b17;
+  --bg-muted: #1a1329;
+  --bg-surface: #130f1e;
+  --bg-dark: #040406;
+  --bg-dark-elevated: #171224;
 
-  --text-primary: #0f172a;
-  --text-secondary: #475569;
-  --text-muted: #64748b;
+  --text-primary: #f8fafc;
+  --text-secondary: #d1d5db;
+  --text-muted: #9ca3af;
   --text-inverse: #f8fafc;
   --text-inverse-muted: #cbd5e1;
 
-  --accent: #1d4ed8;
-  --accent-hover: #1e40af;
-  --accent-soft: #eff6ff;
-  --accent-border: #bfdbfe;
-  --positive: #059669;
-  --positive-soft: #ecfdf5;
-  --nav-active-bg: #d1fae5;
-  --nav-active-border: #6ee7b7;
-  --nav-active-text: #065f46;
+  --accent: #7c3aed;
+  --accent-hover: #6d28d9;
+  --accent-text: #c084fc;
+  --accent-text-hover: #e9d5ff;
+  --accent-soft: rgba(124, 58, 237, 0.16);
+  --accent-border: rgba(168, 85, 247, 0.36);
+  --positive: #34d399;
+  --positive-soft: rgba(16, 185, 129, 0.14);
+  --nav-active-bg: rgba(16, 185, 129, 0.16);
+  --nav-active-border: rgba(52, 211, 153, 0.52);
+  --nav-active-text: #6ee7b7;
 
-  --border: #e2e8f0;
-  --border-strong: #cbd5e1;
-  --border-dark: rgba(255, 255, 255, 0.14);
+  --border: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(168, 85, 247, 0.28);
+  --border-dark: rgba(255, 255, 255, 0.12);
 
-  --error: #dc2626;
-  --error-bg: #fef2f2;
-  --success: #059669;
-  --success-bg: #ecfdf5;
+  --error: #fca5a5;
+  --error-bg: rgba(220, 38, 38, 0.18);
+  --success: #6ee7b7;
+  --success-bg: rgba(5, 150, 105, 0.18);
 
   --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -41,9 +45,9 @@
   --radius-lg: 14px;
   --radius-pill: 9999px;
 
-  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
-  --shadow-md: 0 10px 28px -6px rgba(15, 23, 42, 0.08), 0 4px 10px -4px rgba(15, 23, 42, 0.04);
-  --shadow-dark: 0 20px 44px -12px rgba(2, 6, 23, 0.45);
+  --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.45);
+  --shadow-md: 0 18px 40px -10px rgba(0, 0, 0, 0.72), 0 0 28px -8px rgba(147, 51, 234, 0.32);
+  --shadow-dark: 0 24px 54px -12px rgba(0, 0, 0, 0.85), 0 0 36px -12px rgba(124, 58, 237, 0.28);
 }
 
 *,
@@ -118,13 +122,13 @@ figure:last-child {
 }
 
 a {
-  color: var(--accent);
+  color: var(--accent-text);
   text-decoration: none;
   transition: color 150ms ease, background-color 150ms ease, border-color 150ms ease;
 }
 
 a:hover {
-  color: var(--accent-hover);
+  color: var(--accent-text-hover);
 }
 
 a:focus-visible,
@@ -132,7 +136,7 @@ button:focus-visible,
 input:focus-visible,
 select:focus-visible,
 textarea:focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--accent-text);
   outline-offset: 2px;
 }
 
@@ -164,4 +168,11 @@ table {
 .skip-link:focus {
   left: 16px;
   top: 16px;
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #ffffff 10%, #e9d5ff 55%, #a855f7 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
