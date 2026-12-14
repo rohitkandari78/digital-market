@@ -14,6 +14,30 @@
     var cityInput = form.querySelector('[name="city"]');
     var serviceSelect = form.querySelector('[name="service"]');
     var messageInput = form.querySelector('[name="message"]');
+    var submitBtn = form.querySelector('[type="submit"]');
+    var defaultSubmitLabel = submitBtn ? submitBtn.textContent : "Send Inquiry";
+
+    function setSubmitting(isSubmitting) {
+      if (!submitBtn) {
+        return;
+      }
+      submitBtn.disabled = isSubmitting;
+      submitBtn.textContent = isSubmitting ? "Sending Inquiry..." : defaultSubmitLabel;
+    }
+
+    function getSelectedServiceLabel() {
+      if (serviceSelect && serviceSelect.selectedIndex > 0) {
+        return serviceSelect.options[serviceSelect.selectedIndex].text;
+      }
+      return "Digital Marketing";
+    }
+
+    function isUnconfiguredAction(actionUrl) {
+      return !actionUrl
+        || actionUrl === "#"
+        || actionUrl.indexOf("[") !== -1
+        || actionUrl.indexOf("YOUR_") !== -1;
+    }
 
     function clearErrors() {
       var errorNodes = form.querySelectorAll(".field-error");
@@ -79,9 +103,7 @@
     }
 
     function buildConnectLinks() {
-      var serviceText = serviceSelect && serviceSelect.selectedIndex > 0
-        ? serviceSelect.options[serviceSelect.selectedIndex].text
-        : "Digital Marketing";
+      var serviceText = getSelectedServiceLabel();
       var summaryLines = [
         "Hello HK TECQ Team,",
         "Name: " + (nameInput ? nameInput.value.trim() : ""),
@@ -101,8 +123,8 @@
 
       var bodyText = summaryLines.join("\n");
       var subject = "Consultation Request - " + serviceText;
-      var emailUrl = "mailto:yourmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(bodyText);
-      var waUrl = "https://wa.me/918630206886?text=" + encodeURIComponent(bodyText);
+      var emailUrl = "mailto:hktecqcooperation6@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(bodyText);
+      var waUrl = "https://wa.me/919389962894?text=" + encodeURIComponent(bodyText);
 
       var actionsWrap = document.createElement("div");
       actionsWrap.className = "connect-actions";
@@ -124,30 +146,109 @@
       return actionsWrap;
     }
 
+    function showStatusMessage(kind, text, actionsNode) {
+      if (!statusBox) {
+        return;
+      }
+      statusBox.textContent = text;
+      if (kind === "error") {
+        statusBox.className = "form-status form-status-error";
+      } else {
+        statusBox.className = "form-status form-status-success";
+      }
+      if (actionsNode) {
+        statusBox.appendChild(actionsNode);
+      }
+    }
+
+    function submitToFormspree(actionUrl) {
+      var serviceText = getSelectedServiceLabel();
+      var senderName = nameInput ? nameInput.value.trim() : "Website Visitor";
+      var senderEmail = emailInput ? emailInput.value.trim() : "";
+      var fallbackActions = buildConnectLinks();
+      var formData = new FormData(form);
+
+      formData.set("service", serviceText);
+      formData.set("_subject", "HK TECQ Inquiry - " + serviceText + " (" + senderName + ")");
+      if (senderEmail) {
+        formData.set("_replyto", senderEmail);
+      }
+      formData.set("page_url", window.location.href);
+
+      setSubmitting(true);
+
+      fetch(actionUrl, {
+        method: "POST",
+        body: formData,
+        headers: {
+          "Accept": "application/json"
+        }
+      })
+        .then(function (response) {
+          setSubmitting(false);
+          if (response.ok) {
+            showStatusMessage(
+              "success",
+              "Thank you! Your inquiry has been sent. We will respond within one business day."
+            );
+            form.reset();
+            return;
+          }
+
+          return response.json().catch(function () {
+            return null;
+          }).then(function (data) {
+            var serverMsg = "Unable to submit your inquiry right now.";
+            if (data && Array.isArray(data.errors) && data.errors.length) {
+              serverMsg = data.errors.map(function (err) {
+                return err.message;
+              }).join(" ");
+            } else if (data && data.error) {
+              serverMsg = data.error;
+            }
+            showStatusMessage(
+              "error",
+              serverMsg + " Connect directly via WhatsApp, Email, or call 9389962894:",
+              fallbackActions
+            );
+          });
+        })
+        .catch(function () {
+          setSubmitting(false);
+          showStatusMessage(
+            "error",
+            "Network error while sending inquiry. Please try again or reach us via WhatsApp, Email, or call 9389962894:",
+            fallbackActions
+          );
+        });
+    }
+
     form.addEventListener("submit", function (event) {
       clearErrors();
 
       var firstInvalid = validateForm();
       if (firstInvalid) {
         event.preventDefault();
-        if (statusBox) {
-          statusBox.textContent = "Please review the highlighted fields below and try again.";
-          statusBox.className = "form-status form-status-error";
-        }
+        showStatusMessage("error", "Please review the highlighted fields below and try again.");
         firstInvalid.focus();
         return;
       }
 
       var actionUrl = (form.getAttribute("action") || "").trim();
-      if (actionUrl === "" || actionUrl === "#" || actionUrl === "[FORM_ACTION_URL]") {
+      if (isUnconfiguredAction(actionUrl)) {
         event.preventDefault();
-        if (statusBox) {
-          var actions = buildConnectLinks();
-          statusBox.textContent = "Your inquiry details are ready. Connect instantly via WhatsApp, Email, or call 8630206886:";
-          statusBox.className = "form-status form-status-success";
-          statusBox.appendChild(actions);
-        }
+        showStatusMessage(
+          "success",
+          "Your inquiry details are ready (paste your Formspree URL in contact.html for automatic email delivery). Or connect via WhatsApp, Email, or call 9389962894:",
+          buildConnectLinks()
+        );
         form.reset();
+        return;
+      }
+
+      if (window.fetch && window.FormData) {
+        event.preventDefault();
+        submitToFormspree(actionUrl);
       }
     });
   }
