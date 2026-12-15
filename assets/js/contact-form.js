@@ -17,6 +17,15 @@
     var submitBtn = form.querySelector('[type="submit"]');
     var defaultSubmitLabel = submitBtn ? submitBtn.textContent : "Send Inquiry";
 
+    if (phoneInput) {
+      phoneInput.addEventListener("input", function () {
+        var digitsOnly = phoneInput.value.replace(/\D/g, "").slice(0, 10);
+        if (phoneInput.value !== digitsOnly) {
+          phoneInput.value = digitsOnly;
+        }
+      });
+    }
+
     function setSubmitting(isSubmitting) {
       if (!submitBtn) {
         return;
@@ -79,8 +88,11 @@
         firstInvalid = firstInvalid || nameInput;
       }
 
-      if (phoneInput && phoneDigits.length < 7) {
-        showError(phoneInput, "Please enter a valid phone number with at least 7 digits.");
+      var phonePattern = /^[2-9]\d{9}$/;
+      var repeatedDigitsPattern = /^(\d)\1{9}$/;
+
+      if (phoneInput && (!phonePattern.test(phoneDigits) || repeatedDigitsPattern.test(phoneDigits))) {
+        showError(phoneInput, "Please enter a valid 10-digit phone number.");
         firstInvalid = firstInvalid || phoneInput;
       }
 

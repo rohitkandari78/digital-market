@@ -113,7 +113,7 @@
       <div class="container service-layout">
         <div class="service-main">
           <!-- Paste your live Formspree endpoint URL below (example: https://formspree.io/f/abcdwxyz) -->
-          <form id="contact-form" class="contact-card js-inquiry-form" action="https://formspree.io/f/xwlbowjo" method="post" novalidate>
+          <form id="contact-form" class="contact-card js-inquiry-form" action="https://formspree.io/f/mvkrrlqj" method="post" novalidate>
             <h2>Tell us about your project</h2>
             <p class="section-lead">Required fields ensure our specialists can review your current site before reaching out.</p>
             <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
@@ -126,8 +126,8 @@
                 <input class="form-control" type="text" id="contact-name" name="name" autocomplete="name" placeholder=" " required>
               </div>
               <div class="form-group">
-                <label class="form-label" for="contact-phone">Phone Number</label>
-                <input class="form-control" type="tel" id="contact-phone" name="phone" autocomplete="tel" placeholder=" " required>
+                <label class="form-label" for="contact-phone">Phone Number (10 digits)</label>
+                <input class="form-control" type="tel" id="contact-phone" name="phone" autocomplete="tel" inputmode="numeric" maxlength="10" pattern="[2-9][0-9]{9}" placeholder="10-digit mobile number" required>
               </div>
             </div>
 
